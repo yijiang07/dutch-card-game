@@ -4,20 +4,25 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Reset password · Dutch</title>
+<meta name="theme-color" content="#0C0D11" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@800&family=Inter:wght@400;600;700;800&display=swap" />
 <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
+<header class="app-bar"><a class="brand-mini" href="/"><span class="brand-mark" aria-hidden="true">&spades;</span>Dutch</a></header>
 <div class="landing-wrap">
   <div class="brand" style="margin-bottom:20px;">
-    <div class="suits">&spades; &hearts; &clubs; &diams;</div>
-    <h1 style="font-size:2rem;">Reset password</h1>
+    <h1 style="font-size:2.25rem;">Reset <span class="hl-pill">password</span></h1>
   </div>
-  <div class="card-panel" style="max-width:360px;">
+  <div class="card-panel" style="max-width:380px; width:100%;">
     <div id="content">
       <p class="help-text">Choose a new password for your account.</p>
       <div class="col" style="margin-top:12px;">
         <input type="password" id="pw" placeholder="new password (min 6)" autocomplete="new-password" />
-        <button class="btn-gold" id="submit">Set new password</button>
+        <button class="btn-primary" id="submit">Set new password</button>
       </div>
     </div>
   </div>
@@ -39,18 +44,18 @@ if (!token) {
   ws.onmessage = (e) => {
     let d; try { d = JSON.parse(e.data); } catch (_) { return; }
     if (d.type === 'resetDone') {
-      show('<p class="help-text">✅ Your password has been reset. You can close this page and log in with your new password.</p><div class="row center" style="margin-top:14px;"><a href="/"><button class="btn-gold">Go to Dutch</button></a></div>');
+      show('<p class="help-text" style="display:flex; gap:10px; align-items:flex-start; color:var(--text-2);"><svg class="ico ico-lg" style="color:var(--success); flex:0 0 auto; margin-top:1px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Your password has been reset. You can close this page and log in with your new password.</span></p><div class="row center" style="margin-top:14px;"><a class="btn-primary" href="/" style="display:inline-flex; align-items:center; min-height:44px; padding:0 22px; border-radius:14px; text-decoration:none; font-weight:800;">Go to Dutch</a></div>');
     } else if (d.type === 'errorMsg') {
       const btn = document.getElementById('submit');
       if (btn) { btn.disabled = false; btn.textContent = 'Set new password'; }
-      const err = document.getElementById('err') || (() => { const e2 = document.createElement('div'); e2.id = 'err'; e2.className = 'help-text'; e2.style.color = '#ff9a94'; e2.style.marginTop = '10px'; content.appendChild(e2); return e2; })();
+      const err = document.getElementById('err') || (() => { const e2 = document.createElement('div'); e2.id = 'err'; e2.className = 'help-text'; e2.style.color = 'var(--error)'; e2.style.marginTop = '10px'; content.appendChild(e2); return e2; })();
       err.textContent = d.message;
     }
   };
   document.getElementById('submit').onclick = () => {
     const pw = document.getElementById('pw').value;
     if (pw.length < 6) { alert('Password must be at least 6 characters.'); return; }
-    if (!ready) { alert('Still connecting — try again in a moment.'); return; }
+    if (!ready) { alert('Still connecting. Try again in a moment.'); return; }
     const btn = document.getElementById('submit');
     btn.disabled = true; btn.textContent = 'Resetting…';
     ws.send(JSON.stringify({ type: 'resetPassword', token, newPassword: pw }));
