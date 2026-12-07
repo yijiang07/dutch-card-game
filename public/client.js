@@ -1040,7 +1040,11 @@ function handleServerMessage(data) {
     if (latestState.finalRound && (!prev || !prev.finalRound) && latestState.dutchCallerId) {
       flashDutch(nameOf(latestState, latestState.dutchCallerId));
     }
+    if (prev && prev.phase === 'lobby' && latestState.phase !== 'lobby' && window.track) {
+      track('game_started', { players: (latestState.players || []).length, ranked: !!latestState.ranked });
+    }
     if (latestState.phase === 'reveal' && (!prev || prev.phase !== 'reveal')) {
+      if (window.track) track('round_finished', { players: (latestState.players || []).length });
       launchConfetti();
     }
   } else if (data.type === 'privateReveal') {
@@ -1053,7 +1057,7 @@ function handleServerMessage(data) {
     applyTableFelt(data.tableFelt || 'classic');
     if (data.lang && data.lang !== lang) { lang = data.lang; saveLang(data.lang); }
     try { localStorage.removeItem('dutchRef'); } catch (e) {}  // referral consumed / no longer needed
-    if (data.recoveryCode) showRecoveryModal(data.recoveryCode);
+    if (data.recoveryCode) { showRecoveryModal(data.recoveryCode); if (window.track) track('account_created'); }
     if (friendsPanelOpen || lockerOpen) refreshFriendsPanel(true);   // reflect signed-in state / cosmetics
   } else if (data.type === 'identityFailed') {
     // Stored session is no longer valid (expired, logged out elsewhere, or data reset).
@@ -1386,6 +1390,7 @@ function showInviteToast(fromUsername, code) {
     const prof = loadProfile();
     clearSession();
     sendMsg({ type: 'joinRoom', name: (prof && prof.username) || 'Player', code });
+    if (window.track) track('room_joined', { via: 'link' });
     toast.remove();
   };
   toast.querySelector('#inv-close').onclick = () => toast.remove();
@@ -2702,6 +2707,7 @@ function renderLanding() {
     if (!name) { showToast(t('enterName'), true); return; }
     saveLastName(name);
     sendMsg({ type: 'createRoom', name });
+    if (window.track) track('room_created');
   };
   wrap.querySelector('#invite-btn').onclick = () => inviteFriends();
   wrap.querySelector('#locker-btn').onclick = () => openLocker();
@@ -2710,6 +2716,7 @@ function renderLanding() {
     const name = wrap.querySelector('#create-name').value.trim() || (prof && prof.username) || loadLastName() || t('quickPlayer');
     saveLastName(name);
     sendMsg({ type: 'quickPlay', name });
+    if (window.track) track('quick_play');
   };
   wrap.querySelector('#account-cta').onclick = () => {
     const a = loadProfile();
@@ -2731,6 +2738,7 @@ function renderLanding() {
     }
     saveLastName(p.username);
     sendMsg({ type: 'createRoom', name: p.username, ranked: true });
+    if (window.track) track('ranked_start');
   };
   wrap.querySelector('#join-btn').onclick = () => {
     const name = wrap.querySelector('#join-name').value.trim();
@@ -2739,6 +2747,7 @@ function renderLanding() {
     if (!code) { showToast(t('enterCode'), true); return; }
     saveLastName(name);
     sendMsg({ type: 'joinRoom', name, code });
+    if (window.track) track('room_joined', { via: 'code' });
   };
   wrap.querySelectorAll('.pg-join').forEach((b) => {
     b.onclick = () => {
@@ -2748,6 +2757,7 @@ function renderLanding() {
       if (!name) { showToast(t('enterName'), true); nameField.focus(); return; }
       saveLastName(name);
       sendMsg({ type: 'joinRoom', name, code: b.dataset.code });
+      if (window.track) track('room_joined', { via: 'public' });
     };
   });
   wrap.querySelectorAll('input').forEach((inp) => {
@@ -3235,7 +3245,7 @@ function renderActionBar(state) {
     const endBtn = el(`<button class="btn-gold">${t('endTurn')}</button>`);
     endBtn.onclick = () => sendMsg({ type: 'endTurn' });
     const dutch = el(`<button class="btn-red">${t('callDutch')}</button>`);
-    dutch.onclick = () => sendMsg({ type: 'callDutch' });
+    dutch.onclick = () => { sendMsg({ type: 'callDutch' }); if (window.track) track('dutch_called'); };
     bar.appendChild(endBtn); bar.appendChild(dutch);
     if (canMatch) bar.appendChild(matchButton());
     return bar;
