@@ -136,6 +136,12 @@ button:disabled { opacity: 0.45; cursor: not-allowed; }
 }
 .btn-ghost:hover:not(:disabled), .btn-secondary:hover:not(:disabled) { background: var(--surface-2); border-color: var(--text-faint); }
 .btn-ghost:active:not(:disabled), .btn-secondary:active:not(:disabled) { transform: translateY(1px); }
+/* Tonal: soft denim, for a strong second action next to a primary one */
+.btn-tonal, .invite-primary {
+  background: var(--accent-soft); color: var(--accent-hover); border: 1.5px solid var(--accent-line);
+}
+.btn-tonal:hover:not(:disabled), .invite-primary:hover:not(:disabled) { background: rgba(111,147,214,.2); color: var(--text); }
+.btn-tonal:active:not(:disabled), .invite-primary:active:not(:disabled) { transform: translateY(1px); }
 /* Danger (Call Dutch) and match: same lip shape, meaning colors */
 .btn-red {
   background: var(--error); color: var(--on-accent);
@@ -386,12 +392,7 @@ input[type="text"]:focus, input[type="number"]:focus, input[type="password"]:foc
 }
 .room-code-box .copy-hint { color: var(--text-muted); font-size: 0.8rem; margin-top: 6px; }
 .invite-share { margin-top: 16px; }
-/* Invite: tonal (soft denim) so Start game stays the one primary action */
-.invite-primary {
-  display: inline-flex; align-items: center; gap: 8px; font-size: 1rem; padding: 12px 24px;
-  background: var(--accent-soft); color: var(--accent-hover); border: 1.5px solid var(--accent-line);
-}
-.invite-primary:hover { background: rgba(111,147,214,.2); color: var(--text); }
+.invite-primary { display: inline-flex; align-items: center; gap: 8px; font-size: 1rem; padding: 12px 24px; }
 .invite-quick { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
 .invite-app {
   display: inline-flex; align-items: center; gap: 6px; cursor: pointer; text-decoration: none;
@@ -955,10 +956,10 @@ input[type="text"]:focus, input[type="number"]:focus, input[type="password"]:foc
   padding: 10px 24px; border-radius: var(--r-md); box-shadow: 0 4px 0 #A8473C;
 }
 .tutorial-nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 22px; }
-.tutorial-nav .btn-ghost, .tutorial-nav .btn-gold { padding: 10px 18px; }
-.tutorial-dots { display: flex; gap: 2px; justify-content: center; }
-.tutorial-dot { width: 20px; height: 20px; border-radius: 50%; cursor: pointer; position: relative; }
-.tutorial-dot::after { content: ""; position: absolute; inset: 6px; border-radius: 50%; background: var(--line-2); }
+.tutorial-nav .btn-ghost, .tutorial-nav .btn-gold { padding: 10px 18px; flex: 0 0 auto; }
+.tutorial-dots { display: flex; gap: 0; justify-content: center; flex: 1 1 auto; min-width: 0; flex-wrap: wrap; }
+.tutorial-dot { width: 16px; height: 20px; cursor: pointer; position: relative; }
+.tutorial-dot::after { content: ""; position: absolute; left: 4px; top: 6px; width: 8px; height: 8px; border-radius: 50%; background: var(--line-2); }
 .tutorial-dot.on::after { background: var(--accent); }
 
 /* ==========================================================================
@@ -1119,6 +1120,8 @@ input[type="text"]:focus, input[type="number"]:focus, input[type="password"]:foc
   #lobby-leave { margin-top: 2px !important; }
 
   .reveal-wrap { padding-top: 20px; }
+  .tutorial-nav { flex-wrap: wrap; }
+  .tutorial-dots { order: -1; flex-basis: 100%; margin-bottom: 4px; }
   .lobby-wrap, .reveal-wrap { padding-bottom: 136px; }
 }
 

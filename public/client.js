@@ -3496,7 +3496,7 @@ function renderReveal(state) {
         : `<span class="help-text">${escapeHtml(t('waitingNewRound'))}</span>`}
     </div>
     <div class="row center" style="margin-top:12px;">
-      <button class="${iWon ? 'btn-primary share-win' : 'btn-ghost'} btn-ico" id="share-result-btn">${iWon ? ico('share') + ' ' + escapeHtml(t('shareWin')) : ico('camera') + ' ' + escapeHtml(t('shareResult'))}</button>
+      <button class="${iWon ? 'btn-tonal share-win' : 'btn-ghost'} btn-ico" id="share-result-btn">${iWon ? ico('share') + ' ' + escapeHtml(t('shareWin')) : ico('camera') + ' ' + escapeHtml(t('shareResult'))}</button>
     </div>
     <div class="row center" style="margin-top:12px;" id="reveal-leave"></div>
   </div>`);
