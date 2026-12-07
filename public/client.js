@@ -80,11 +80,11 @@ function saveLastName(n) { try { localStorage.setItem('dutchLastName', n); } cat
 
 /* ---------- Internationalization ---------- */
 const LANGS = [
-  { code: 'en', name: 'English', flag: '🇬🇧' },
-  { code: 'es', name: 'Español', flag: '🇪🇸' },
-  { code: 'fr', name: 'Français', flag: '🇫🇷' },
-  { code: 'de', name: 'Deutsch', flag: '🇩🇪' },
-  { code: 'zh', name: '中文', flag: '🇨🇳' },
+  { code: 'en', name: 'English' },
+  { code: 'es', name: 'Español' },
+  { code: 'fr', name: 'Français' },
+  { code: 'de', name: 'Deutsch' },
+  { code: 'zh', name: '中文' },
 ];
 const TRANSLATIONS = {
   en: {
@@ -101,17 +101,17 @@ const TRANSLATIONS = {
     // toasts
     enterName: 'Enter your name first.', enterCode: 'Enter a room code.',
     roomCodeCopied: 'Room code copied!', inviteLinkCopied: 'Invite link copied!',
-    recoveryCopied: 'Recovery code copied!', playingGuest: 'Playing as guest — create or join a game below.',
+    recoveryCopied: 'Recovery code copied!', playingGuest: 'Playing as guest. Create or join a game below.',
     enterUserPass: 'Enter a username and password.', emailSaved: 'Email saved.',
-    youWon: '🏆 You won! ({n} wins)', gameRecorded: 'Game recorded ({n} played)',
+    youWon: 'You won! ({n} wins)', gameRecorded: 'Game recorded ({n} played)',
     // lobby
-    roomShare: 'Room code — share this', tapCopy: 'Tap the code to copy', copyInvite: 'Copy invite link',
-    copyLink: 'Copy link', inviteMsg: 'Join my Dutch game — lowest score wins!',
+    roomShare: 'Room code to share', tapCopy: 'Tap the code to copy', copyInvite: 'Copy invite link',
+    copyLink: 'Copy link', inviteMsg: 'Join my Dutch game. Lowest score wins!',
     addBotTitle: 'Add a bot', houseRules: 'House rules', cardsEach: 'Cards each', matchWindowLbl: 'Match window',
     mode_classic: 'Classic', mode_blitz: 'Blitz', mode_powers: 'Full Powers', mode_marathon: 'Marathon',
-    modeTipClassic: 'Standard rules — 4 cards, basic powers', modeTipBlitz: 'Fast: 15s turns, quick match window', modeTipPowers: 'All card powers active', modeTipMarathon: '6 cards, full powers, relaxed pace',
+    modeTipClassic: 'Standard rules: 4 cards, basic powers', modeTipBlitz: 'Fast: 15s turns, quick match window', modeTipPowers: 'All card powers active', modeTipMarathon: '6 cards, full powers, relaxed pace',
     matchingLbl: 'Matching', turnLimitLbl: 'Turn limit', optOff: 'off', optOn: 'on',
-    needTwo: 'Need at least 2 players to start.', readyPlayers: 'Ready — {n} players',
+    needTwo: 'Need at least 2 players to start.', readyPlayers: 'Ready with {n} players',
     waitingHost: 'Waiting for the host to start the game…', hostTag: 'host', youTag: 'you', removeBot: 'Remove bot',
     rulesSummary: '{cards} cards · {win}s match window · matching {matching} · {limit}',
     turnLimitVal: '{n}s turn limit', noTurnLimit: 'no turn limit',
@@ -121,22 +121,22 @@ const TRANSLATIONS = {
     peekSub: 'Everyone will privately look at this many of their own {n} cards before play begins.',
     hangTight: 'Hang tight…', donePeeking: 'Done peeking',
     // table
-    drawLbl: 'Draw', discardLbl: 'Discard', yourHand: 'Your Hand', yourHandDutch: 'Your Hand — you called Dutch',
+    drawLbl: 'Draw', discardLbl: 'Discard', yourHand: 'Your Hand', yourHandDutch: 'Your hand (you called Dutch)',
     roomTag: 'Room {code}',
     // banners
-    matchingPick: '⏸ Matching — pick a card', playPaused: 'Play is paused',
-    xMatching: '⏸ {name} is matching', playPausedE: 'Play is paused…',
+    matchingPick: 'Matching: pick a card', playPaused: 'Play is paused',
+    xMatching: '{name} is matching', playPausedE: 'Play is paused…',
     yourTurnPeek: 'Your turn to peek', lookAtCards: 'Look at {n} of your own cards ({done}/{n} done)',
     xPeeking: '{name} is peeking at their cards', everyoneHang: 'Everyone else, hang tight…',
-    xTurn: "{name}'s turn", finalRound: 'Final round! {name} called Dutch — {n} turn(s) left',
+    xTurn: "{name}'s turn", finalRound: 'Final round! {name} called Dutch. {n} turn(s) left',
     jackSecondMsg: 'Jack: pick the second card', jackFirstMsg: 'Jack: pick the first card to swap',
     jackResolving: 'Resolving a Jack…', queenPickMsg: 'Queen: pick any card to peek at', queenResolving: 'Resolving a Queen…',
     aceChooseMsg: 'Ace: choose who receives a face-down card', aceResolving: 'Resolving an Ace…',
-    endOrDutch: 'End your turn — or call Dutch', xFinishing: '{name} is finishing their turn…',
+    endOrDutch: 'End your turn or call Dutch', xFinishing: '{name} is finishing their turn…',
     // action bar
     waitingForX: 'Waiting for {name}…', matchPrompt: 'Matching! Tap one of your cards of the same rank as the discard ({card}). Wrong = penalty card.',
-    cancel: 'Cancel', xMatchingPaused: '⏸ {name} is matching — play paused',
-    clickOwnCard: 'Click one of your own cards above.', youCanAct: 'You can act in {n}s — anyone can match the discard now.',
+    cancel: 'Cancel', xMatchingPaused: '{name} is matching. Play paused',
+    clickOwnCard: 'Click one of your own cards above.', youCanAct: 'You can act in {n}s. Anyone can match the discard now.',
     jackClickSecond: 'Click the second card to swap with.', jackClickAny: 'Click any card on the table to start the blind swap.',
     queenClickAny: 'Click any card on the table to peek at it.',
     // opponent tags
@@ -144,7 +144,7 @@ const TRANSLATIONS = {
     // reveal
     roundOver: 'Round Over', allRevealed: 'All cards revealed', winner: 'WINNER', ptsUnit: 'pts',
     shareResult: 'Share result', shareWin: 'Share your win', shareSaved: 'Image saved & link copied!', shareNoResult: 'No result to share.',
-    shareWonText: 'I won at Dutch with {total} points! 🏆 Lowest score wins — play free:', sharePlayText: 'I’m playing Dutch — the card game where the lowest score wins:',
+    shareWonText: 'I won at Dutch with {total} points! Lowest score wins. Play free:', sharePlayText: 'I’m playing Dutch, the card game where the lowest score wins:',
     waitingNewRound: 'Waiting for the host to start a new round…', matchStandings: 'Match standings · {n} rounds',
     // reveal modal
     yourPeek: 'Your Peek', queensPeek: "Queen's Peek", gotIt: 'Got it',
@@ -157,7 +157,7 @@ const TRANSLATIONS = {
     orEmailReset: 'Or email me a reset link', phUserOrEmail: 'username or email', backToLogin: '← Back to log in',
     signupIntro: 'Create an account so friends can find you and you can log in from any device.',
     loginIntro: 'Log in to see your friends and invites.', phUsernameRules: 'username (3–16 letters/numbers)',
-    phPassword: 'password (min 6)', phEmailOpt: 'email (optional — for password resets)',
+    phPassword: 'password (min 6)', phEmailOpt: 'email (optional, for password resets)',
     createAccount: 'Create account', forgotPw: 'Forgot password?', playGuest: 'Play as guest →',
     // recovery modal
     saveRecovery: 'Save your recovery code',
@@ -166,36 +166,36 @@ const TRANSLATIONS = {
     // friends panel
     signedInAs: 'Signed in as', logout: 'Log out', phAddEmail: 'add email for password resets', save: 'Save',
     phAddFriend: 'Add friend by username', add: 'Add', requests: 'Requests', accept: 'Accept',
-    sentWaiting: 'Sent — waiting', friendsCount: 'Friends ({n})', noFriends: 'No friends yet — add someone by their username.',
+    sentWaiting: 'Sent, waiting', friendsCount: 'Friends ({n})', noFriends: 'No friends yet. Add someone by their username.',
     invite: 'Invite', onlineInvite: 'Online friends can be invited straight into your lobby.',
     cancelRequest: 'Cancel request', unfriend: 'Unfriend', joinBtn: 'Join', invitedYou: '{name} invited you to game',
     // leaderboard
     leaderboardTitle: 'Leaderboard', loading: 'Loading…', yourStats: 'Your stats', statWins: 'wins', statGames: 'games',
     statBestRound: 'best round', statAccuracy: 'accuracy', statRank: 'rank',
     accuracyExplain: 'Accuracy = share of your draw/swap decisions that were the best move given what you knew at the time.',
-    loginForLb: 'Log in (👥) to have your games counted on the leaderboard.', topPlayers: 'Top players',
-    lbPlayer: 'Player', lbWins: 'Wins', lbAcc: 'Acc', noGames: 'No games played yet — be the first!',
-    ranked1v1: 'Ranked 1v1', rankedNeedLogin: 'Log in to play ranked — open the 👥 menu.',
+    loginForLb: 'Log in from the Friends menu to have your games counted on the leaderboard.', topPlayers: 'Top players',
+    lbPlayer: 'Player', lbWins: 'Wins', lbAcc: 'Acc', noGames: 'No games played yet. Be the first!',
+    ranked1v1: 'Ranked 1v1', rankedNeedLogin: 'Log in to play ranked. Open the Friends menu.',
     rankedTag: 'Ranked 1v1', rankedRules: 'Standard rules · Glicko-rated',
-    rankedWaitOpp: 'Share the code — waiting for an opponent to join…',
+    rankedWaitOpp: 'Share the code. Waiting for an opponent to join…',
     ratingCol: 'Rating', recordCol: 'W–L', statRating: 'rating', statRanked: 'ranked', unranked: 'unranked',
-    lbAllTime: 'All-time', lbThisWeek: 'This week', winsCol: 'Wins', gamesCol: 'Games', noGamesWeek: 'No games this week yet — play one!',
+    lbAllTime: 'All-time', lbThisWeek: 'This week', winsCol: 'Wins', gamesCol: 'Games', noGamesWeek: 'No games this week yet. Play one!',
     lbWeekYou: 'You: #{rank} · {w} wins in {g} games this week', lbWeekUnranked: 'Win a game to join this week’s board.',
     ratingToast: 'Ranked rating: {rating} ({delta})',
     authCta: 'Log in / Sign up', authCtaSub: 'Save your stats, add friends & play ranked.',
-    powerYours: 'Matched power — your move!', powerOther: '{name} is using a matched power…',
-    recentGames: 'Recent games', noHistory: 'No games yet — play a round!',
-    liveGames: 'Live games — tap to join',
+    powerYours: 'Matched power: your move!', powerOther: '{name} is using a matched power…',
+    recentGames: 'Recent games', noHistory: 'No games yet. Play a round!',
+    liveGames: 'Live games: tap to join',
     finalMatch: 'Last chance to match!', finalMatchSub: 'Revealing scores…',
     histShed: 'Cards shed (matches)', histPowers: 'Powers used',
     tierBronze: 'Bronze', tierSilver: 'Silver', tierGold: 'Gold', tierPlatinum: 'Platinum', tierDiamond: 'Diamond', tierMaster: 'Master',
     achievementsLabel: 'Achievements', achUnlocked: 'Achievement unlocked',
     ach_first_win: 'First Win', ach_red_king: 'Red King', ach_perfect_round: 'Flawless Round', ach_shed3: 'Card Shark', ach_power3: 'Power Player', ach_low_score: 'Featherweight', ach_dutch_win: 'Called It', ach_ranked_win: 'Ranked Victory', ach_veteran: 'Veteran', ach_invite_1: 'Recruiter', ach_invite_5: 'Ambassador', ach_invite_10: 'Evangelist', ach_streak_3: 'On Fire', ach_streak_7: 'Unstoppable', ach_streak_30: 'Dedicated',
-    achd_first_win: 'Win your first round', achd_red_king: 'Hold a red King — it scores 0', achd_perfect_round: 'Make every draw/swap the best move in a round', achd_shed3: 'Shed 3+ cards in one round', achd_power3: 'Trigger 3+ card powers in one round', achd_low_score: 'Win a round with 3 points or fewer', achd_dutch_win: 'Call Dutch and win the round', achd_ranked_win: 'Win a ranked 1v1 game', achd_veteran: 'Play 25 games', achd_invite_1: 'Invite a friend who signs up', achd_invite_5: 'Get 5 friends to sign up', achd_invite_10: 'Get 10 friends to sign up', achd_streak_3: 'Play 3 days in a row', achd_streak_7: 'Play 7 days in a row', achd_streak_30: 'Play 30 days in a row',
+    achd_first_win: 'Win your first round', achd_red_king: 'Hold a red King (it scores 0)', achd_perfect_round: 'Make every draw/swap the best move in a round', achd_shed3: 'Shed 3+ cards in one round', achd_power3: 'Trigger 3+ card powers in one round', achd_low_score: 'Win a round with 3 points or fewer', achd_dutch_win: 'Call Dutch and win the round', achd_ranked_win: 'Win a ranked 1v1 game', achd_veteran: 'Play 25 games', achd_invite_1: 'Invite a friend who signs up', achd_invite_5: 'Get 5 friends to sign up', achd_invite_10: 'Get 10 friends to sign up', achd_streak_3: 'Play 3 days in a row', achd_streak_7: 'Play 7 days in a row', achd_streak_30: 'Play 30 days in a row',
     liveNow: '{p} online · {g} live games',
     inviteFriends: 'Invite friends', inviteCopied: 'Invite link copied!', inviteNeedLogin: 'Log in to get your invite link.', statInvited: 'invited',
-    shareText: 'Play Dutch with me — lowest score wins!', referralJoined: 'A friend joined with your invite! ({n} total)',
-    cardBacksLabel: 'Card backs', cardBacksHint: 'Unlock designs as you play — everyone at the table sees the back you equip.',
+    shareText: 'Play Dutch with me. Lowest score wins!', referralJoined: 'A friend joined with your invite! ({n} total)',
+    cardBacksLabel: 'Card backs', cardBacksHint: 'Unlock designs as you play. Everyone at the table sees the back you equip.',
     backEquip: 'Equip', backEquippedTag: 'Equipped', backEquipped: '{name} equipped',
     back_classic: 'Classic', back_crimson: 'Crimson', back_emerald: 'Emerald', back_amber: 'Amber', back_royal: 'Royal', back_noir: 'Noir',
     backReqDefault: 'Always yours', backReqCrimson: 'Win a game', backReqEmerald: 'Play 10 games',
@@ -204,8 +204,8 @@ const TRANSLATIONS = {
     backReqOcean: 'Play 25 games', backReqRose: 'Win 5 games', backReqSunset: 'Win 25 games',
     backReqFrost: 'Invite 3 friends', backReqOrchid: 'Earn 10 achievements', backReqAurora: 'Reach Master (2000)',
     back_welcome: 'Welcome', backReqWelcome: "Join via a friend's invite", ach_welcomed: 'Welcomed', achd_welcomed: "Join through a friend's invite link",
-    welcomeRewardMsg: 'Welcome! You unlocked the Welcome card back for joining through a friend.', refNudge: '{name} invited you — sign up to unlock a bonus card back!',
-    tableFeltsLabel: 'Table felt', tableFeltsHint: 'Set your table’s color — just for your own view.',
+    welcomeRewardMsg: 'Welcome! You unlocked the Welcome card back for joining through a friend.', refNudge: '{name} invited you. Sign up to unlock a bonus card back!',
+    tableFeltsLabel: 'Table felt', tableFeltsHint: 'Set your table’s color, just for your own view.',
     felt_classic: 'Emerald', felt_midnight: 'Midnight', felt_slate: 'Slate', felt_crimson: 'Crimson', felt_royal: 'Royal', felt_sunrise: 'Sunrise',
     feltReqDefault: 'Always yours', feltReqMidnight: 'Play 5 games', feltReqSlate: 'Play 20 games',
     feltReqCrimson: 'Win 3 games', feltReqRoyal: 'Earn 3 achievements', feltReqSunrise: 'Reach Gold (1550)',
@@ -223,22 +223,22 @@ const TRANSLATIONS = {
     // tutorial
     tutStep: 'Step {n} of {total}', tutBack: 'Back', tutNext: 'Next', tutPlay: "Let's play", tutClose: 'Close',
     tutTitle1: 'Welcome to Dutch',
-    tutBody1: 'Everyone gets a row of face-down cards. The goal is simple: have the <strong>lowest total score</strong> when someone calls “Dutch”. Low cards good, high cards bad — and memory matters.',
+    tutBody1: 'Everyone gets a row of face-down cards. The goal is simple: have the <strong>lowest total score</strong> when someone calls “Dutch”. Low cards good, high cards bad, and memory matters.',
     tutTitle2: 'What cards are worth',
     tutBody2: 'Number cards are worth their face value. <strong>Ace = 1</strong>, <strong>Jack = 11</strong>, <strong>Queen = 12</strong>.<br/>The twist: a <strong>red King is 0</strong> (the best card in the game!), but a <strong>black King is 13</strong> (the worst).',
     tutTitle3: 'Peek at the start',
     tutBody3: 'Before play begins, one player picks a number (0–4). Everyone then <strong>secretly looks at that many of their own cards</strong>. Try to remember what and where they are!',
     tutTitle4: 'On your turn',
-    tutBody4: 'Do <strong>one</strong> of two things:<br/>• <strong>Swap</strong> the face-up discard card into your row — replace a high card with this lower one to cut your score.<br/>• <strong>Flip</strong> the top of the draw pile onto the discard — mainly to trigger a power card.<br/>Then end your turn.',
+    tutBody4: 'Do <strong>one</strong> of two things:<br/>• <strong>Swap</strong> the face-up discard card into your row. Replace a high card with this lower one to cut your score.<br/>• <strong>Flip</strong> the top of the draw pile onto the discard, mainly to trigger a power card.<br/>Then end your turn.',
     tutTitle5: 'Power cards',
-    tutBody5: 'When a <strong>J</strong>, <strong>Q</strong>, or <strong>A</strong> lands face-up (you flipped it, or discarded it from your row) its power fires:<br/>• <strong>Jack</strong> — blind-swap any two cards on the table.<br/>• <strong>Queen</strong> — secretly peek at any one card.<br/>• <strong>Ace</strong> — give a face-down card to any player (raising their score).',
+    tutBody5: 'When a <strong>J</strong>, <strong>Q</strong>, or <strong>A</strong> lands face-up (you flipped it, or discarded it from your row) its power fires:<br/>• <strong>Jack</strong>: blind-swap any two cards on the table.<br/>• <strong>Queen</strong>: secretly peek at any one card.<br/>• <strong>Ace</strong>: give a face-down card to any player (raising their score).',
     tutTitle6: 'Matching',
-    tutBody6: "If you know one of your face-down cards has the <strong>same rank</strong> as the discard-pile card (e.g. any two 7s, or two Kings), tap <strong>Match</strong> and pick it to drop it — now you have one fewer card. You can do this <strong>even when it isn't your turn</strong>! But guess wrong and you draw a <strong>penalty card</strong>. When a turn begins, the player waits a couple seconds first, so everyone gets a chance to match.",
+    tutBody6: "If you know one of your face-down cards has the <strong>same rank</strong> as the discard-pile card (e.g. any two 7s, or two Kings), tap <strong>Match</strong> and pick it to drop it. Now you have one fewer card. You can do this <strong>even when it isn't your turn</strong>! But guess wrong and you draw a <strong>penalty card</strong>. When a turn begins, the player waits a couple seconds first, so everyone gets a chance to match.",
     tutTitle7: 'Calling “Dutch”',
-    tutBody7: "Think you have the lowest total? Take your turn, then <strong>call Dutch</strong>. Everyone else gets <strong>one final turn</strong>, then all cards flip up and scores are revealed. Lowest wins — so call it when you're confident!",
+    tutBody7: "Think you have the lowest total? Take your turn, then <strong>call Dutch</strong>. Everyone else gets <strong>one final turn</strong>, then all cards flip up and scores are revealed. Lowest wins, so call it when you're confident!",
     tutTitle8: "You're ready!",
-    tutBody8: '<strong>Create a game</strong> and share the code with friends, <strong>add bots</strong> to practice against, or open the 👥 menu to claim a username and add friends. Have fun!',
-    tutTagBest: '0 — best!', tutTag1: '1', tutTagWorst: '13 — worst', tutTagSwap: 'swap', tutTagPeek: 'peek',
+    tutBody8: '<strong>Create a game</strong> and share the code with friends, <strong>add bots</strong> to practice against, or open the Friends menu to claim a username and add friends. Have fun!',
+    tutTagBest: '0, best!', tutTag1: '1', tutTagWorst: '13, worst', tutTagSwap: 'swap', tutTagPeek: 'peek',
     tutTagGive: 'give', tutTagDiscard: 'discard', tutTagYourCard: 'your card',
   },
   es: {
@@ -256,7 +256,7 @@ const TRANSLATIONS = {
     roomCodeCopied: '¡Código copiado!', inviteLinkCopied: '¡Enlace de invitación copiado!',
     recoveryCopied: '¡Código de recuperación copiado!', playingGuest: 'Jugando como invitado — crea o únete a una partida abajo.',
     enterUserPass: 'Introduce un usuario y contraseña.', emailSaved: 'Correo guardado.',
-    youWon: '🏆 ¡Ganaste! ({n} victorias)', gameRecorded: 'Partida registrada ({n} jugadas)',
+    youWon: '¡Ganaste! ({n} victorias)', gameRecorded: 'Partida registrada ({n} jugadas)',
     roomShare: 'Código de sala — compártelo', tapCopy: 'Toca el código para copiar', copyInvite: 'Copiar enlace de invitación',
     copyLink: 'Copiar enlace', inviteMsg: '¡Únete a mi partida de Dutch — gana el que menos puntos tenga!',
     addBotTitle: 'Añadir un bot', houseRules: 'Reglas de la casa', cardsEach: 'Cartas cada uno', matchWindowLbl: 'Ventana de emparejado',
@@ -273,8 +273,8 @@ const TRANSLATIONS = {
     hangTight: 'Un momento…', donePeeking: 'Listo',
     drawLbl: 'Mazo', discardLbl: 'Descarte', yourHand: 'Tu mano', yourHandDutch: 'Tu mano — cantaste Dutch',
     roomTag: 'Sala {code}',
-    matchingPick: '⏸ Emparejando — elige una carta', playPaused: 'Juego en pausa',
-    xMatching: '⏸ {name} está emparejando', playPausedE: 'Juego en pausa…',
+    matchingPick: 'Emparejando — elige una carta', playPaused: 'Juego en pausa',
+    xMatching: '{name} está emparejando', playPausedE: 'Juego en pausa…',
     yourTurnPeek: 'Tu turno de mirar', lookAtCards: 'Mira {n} de tus cartas ({done}/{n} hechas)',
     xPeeking: '{name} está mirando sus cartas', everyoneHang: 'Los demás, un momento…',
     xTurn: 'Turno de {name}', finalRound: '¡Ronda final! {name} cantó Dutch — quedan {n} turno(s)',
@@ -283,14 +283,14 @@ const TRANSLATIONS = {
     aceChooseMsg: 'As: elige quién recibe una carta boca abajo', aceResolving: 'Resolviendo un As…',
     endOrDutch: 'Termina tu turno — o canta Dutch', xFinishing: '{name} está terminando su turno…',
     waitingForX: 'Esperando a {name}…', matchPrompt: '¡Empareja! Toca una de tus cartas del mismo valor que el descarte ({card}). Si fallas = carta de penalización.',
-    cancel: 'Cancelar', xMatchingPaused: '⏸ {name} está emparejando — juego en pausa',
+    cancel: 'Cancelar', xMatchingPaused: '{name} está emparejando — juego en pausa',
     clickOwnCard: 'Toca una de tus propias cartas arriba.', youCanAct: 'Podrás actuar en {n}s — cualquiera puede emparejar el descarte ahora.',
     jackClickSecond: 'Toca la segunda carta para el cambio.', jackClickAny: 'Toca cualquier carta de la mesa para el cambio a ciegas.',
     queenClickAny: 'Toca cualquier carta de la mesa para mirarla.',
     tagLeft: 'SE FUE', tagTurn: 'TURNO', tagOffline: 'DESCONECTADO',
     roundOver: 'Fin de la ronda', allRevealed: 'Cartas reveladas', winner: 'GANADOR', ptsUnit: 'pts',
     shareResult: 'Compartir', shareWin: 'Comparte tu victoria', shareSaved: '¡Imagen guardada y enlace copiado!', shareNoResult: 'No hay resultado para compartir.',
-    shareWonText: '¡Gané en Dutch con {total} puntos! 🏆 Gana quien menos suma — juega gratis:', sharePlayText: 'Estoy jugando a Dutch — el juego de cartas donde gana la puntuación más baja:',
+    shareWonText: '¡Gané en Dutch con {total} puntos! Gana quien menos suma — juega gratis:', sharePlayText: 'Estoy jugando a Dutch — el juego de cartas donde gana la puntuación más baja:',
     waitingNewRound: 'Esperando a que el anfitrión empiece otra ronda…', matchStandings: 'Clasificación · {n} rondas',
     yourPeek: 'Tu vistazo', queensPeek: 'Vistazo de la Reina', gotIt: 'Entendido',
     soundTip: 'Sonido', leaderboardTip: 'Clasificación',
@@ -313,9 +313,9 @@ const TRANSLATIONS = {
     leaderboardTitle: 'Clasificación', loading: 'Cargando…', yourStats: 'Tus estadísticas', statWins: 'victorias', statGames: 'partidas',
     statBestRound: 'mejor ronda', statAccuracy: 'precisión', statRank: 'puesto',
     accuracyExplain: 'Precisión = proporción de tus decisiones de robar/cambiar que fueron la mejor jugada según lo que sabías en ese momento.',
-    loginForLb: 'Entra (👥) para que tus partidas cuenten en la clasificación.', topPlayers: 'Mejores jugadores',
+    loginForLb: 'Entra desde el menú Amigos para que tus partidas cuenten en la clasificación.', topPlayers: 'Mejores jugadores',
     lbPlayer: 'Jugador', lbWins: 'Victorias', lbAcc: 'Prec', noGames: 'Aún no hay partidas — ¡sé el primero!',
-    ranked1v1: 'Clasificatoria 1v1', rankedNeedLogin: 'Entra para jugar clasificatorias — abre el menú 👥.',
+    ranked1v1: 'Clasificatoria 1v1', rankedNeedLogin: 'Entra para jugar clasificatorias — abre el menú Amigos.',
     rankedTag: 'Clasificatoria 1v1', rankedRules: 'Reglas estándar · con rating Glicko',
     rankedWaitOpp: 'Comparte el código — esperando a un rival…',
     ratingCol: 'Rating', recordCol: 'V–D', statRating: 'rating', statRanked: 'clasif.', unranked: 'sin rating',
@@ -376,7 +376,7 @@ const TRANSLATIONS = {
     tutTitle7: 'Cantar “Dutch”',
     tutBody7: '¿Crees que tienes el total más bajo? Juega tu turno y luego <strong>canta Dutch</strong>. Los demás tienen <strong>un último turno</strong>, luego se revelan todas las cartas y las puntuaciones. ¡Gana la más baja, así que cántalo cuando estés seguro!',
     tutTitle8: '¡Listo!',
-    tutBody8: '<strong>Crea una partida</strong> y comparte el código con amigos, <strong>añade bots</strong> para practicar, o abre el menú 👥 para elegir un usuario y añadir amigos. ¡Diviértete!',
+    tutBody8: '<strong>Crea una partida</strong> y comparte el código con amigos, <strong>añade bots</strong> para practicar, o abre el menú Amigos para elegir un usuario y añadir amigos. ¡Diviértete!',
     tutTagBest: '0 — ¡la mejor!', tutTag1: '1', tutTagWorst: '13 — la peor', tutTagSwap: 'cambio', tutTagPeek: 'mirar',
     tutTagGive: 'dar', tutTagDiscard: 'descarte', tutTagYourCard: 'tu carta',
   },
@@ -395,7 +395,7 @@ const TRANSLATIONS = {
     roomCodeCopied: 'Code copié !', inviteLinkCopied: "Lien d'invitation copié !",
     recoveryCopied: 'Code de récupération copié !', playingGuest: 'En invité — créez ou rejoignez une partie ci-dessous.',
     enterUserPass: 'Entrez un identifiant et un mot de passe.', emailSaved: 'E-mail enregistré.',
-    youWon: '🏆 Gagné ! ({n} victoires)', gameRecorded: 'Partie enregistrée ({n} jouées)',
+    youWon: 'Gagné ! ({n} victoires)', gameRecorded: 'Partie enregistrée ({n} jouées)',
     roomShare: 'Code de salle — partagez-le', tapCopy: 'Touchez le code pour copier', copyInvite: "Copier le lien d'invitation",
     copyLink: 'Copier le lien', inviteMsg: 'Rejoins ma partie de Dutch — le score le plus bas gagne !',
     addBotTitle: 'Ajouter un bot', houseRules: 'Règles', cardsEach: 'Cartes chacun', matchWindowLbl: "Fenêtre d'association",
@@ -412,8 +412,8 @@ const TRANSLATIONS = {
     hangTight: 'Un instant…', donePeeking: 'Terminé',
     drawLbl: 'Pioche', discardLbl: 'Défausse', yourHand: 'Votre main', yourHandDutch: 'Votre main — vous avez annoncé Dutch',
     roomTag: 'Salle {code}',
-    matchingPick: '⏸ Association — choisissez une carte', playPaused: 'Jeu en pause',
-    xMatching: '⏸ {name} associe', playPausedE: 'Jeu en pause…',
+    matchingPick: 'Association — choisissez une carte', playPaused: 'Jeu en pause',
+    xMatching: '{name} associe', playPausedE: 'Jeu en pause…',
     yourTurnPeek: 'À vous de regarder', lookAtCards: 'Regardez {n} de vos cartes ({done}/{n} faites)',
     xPeeking: '{name} regarde ses cartes', everyoneHang: 'Les autres, patientez…',
     xTurn: 'Tour de {name}', finalRound: 'Dernier tour ! {name} a annoncé Dutch — {n} tour(s) restant(s)',
@@ -422,14 +422,14 @@ const TRANSLATIONS = {
     aceChooseMsg: 'As : choisissez qui reçoit une carte face cachée', aceResolving: "Résolution de l'As…",
     endOrDutch: 'Finissez votre tour — ou annoncez Dutch', xFinishing: '{name} finit son tour…',
     waitingForX: 'En attente de {name}…', matchPrompt: 'Association ! Touchez une de vos cartes du même rang que la défausse ({card}). Erreur = carte de pénalité.',
-    cancel: 'Annuler', xMatchingPaused: '⏸ {name} associe — jeu en pause',
+    cancel: 'Annuler', xMatchingPaused: '{name} associe — jeu en pause',
     clickOwnCard: 'Touchez une de vos cartes ci-dessus.', youCanAct: 'Vous pourrez agir dans {n}s — tout le monde peut associer la défausse maintenant.',
     jackClickSecond: 'Touchez la deuxième carte à échanger.', jackClickAny: "Touchez n'importe quelle carte pour l'échange à l'aveugle.",
     queenClickAny: "Touchez n'importe quelle carte de la table pour la regarder.",
     tagLeft: 'PARTI', tagTurn: 'TOUR', tagOffline: 'HORS LIGNE',
     roundOver: 'Fin de la manche', allRevealed: 'Cartes révélées', winner: 'GAGNANT', ptsUnit: 'pts',
     shareResult: 'Partager', shareWin: 'Partagez votre victoire', shareSaved: 'Image enregistrée et lien copié !', shareNoResult: 'Aucun résultat à partager.',
-    shareWonText: "J'ai gagné à Dutch avec {total} points ! 🏆 Le plus bas score gagne — jouez gratuitement :", sharePlayText: 'Je joue à Dutch — le jeu de cartes où le score le plus bas gagne :',
+    shareWonText: "J'ai gagné à Dutch avec {total} points ! Le plus bas score gagne — jouez gratuitement :", sharePlayText: 'Je joue à Dutch — le jeu de cartes où le score le plus bas gagne :',
     waitingNewRound: "En attente d'une nouvelle manche par l'hôte…", matchStandings: 'Classement · {n} manches',
     yourPeek: 'Votre coup d’œil', queensPeek: 'Coup d’œil de la Dame', gotIt: 'Compris',
     soundTip: 'Son', leaderboardTip: 'Classement',
@@ -452,9 +452,9 @@ const TRANSLATIONS = {
     leaderboardTitle: 'Classement', loading: 'Chargement…', yourStats: 'Vos stats', statWins: 'victoires', statGames: 'parties',
     statBestRound: 'meilleure manche', statAccuracy: 'précision', statRank: 'rang',
     accuracyExplain: 'Précision = part de vos décisions de pioche/échange qui étaient le meilleur coup selon ce que vous saviez à ce moment-là.',
-    loginForLb: 'Connectez-vous (👥) pour que vos parties comptent au classement.', topPlayers: 'Meilleurs joueurs',
+    loginForLb: 'Connectez-vous depuis le menu Amis pour que vos parties comptent au classement.', topPlayers: 'Meilleurs joueurs',
     lbPlayer: 'Joueur', lbWins: 'Victoires', lbAcc: 'Préc', noGames: 'Aucune partie jouée — soyez le premier !',
-    ranked1v1: 'Classé 1v1', rankedNeedLogin: 'Connectez-vous pour jouer en classé — ouvrez le menu 👥.',
+    ranked1v1: 'Classé 1v1', rankedNeedLogin: 'Connectez-vous pour jouer en classé — ouvrez le menu Amis.',
     rankedTag: 'Classé 1v1', rankedRules: 'Règles standard · classement Glicko',
     rankedWaitOpp: 'Partagez le code — en attente d\'un adversaire…',
     ratingCol: 'Rating', recordCol: 'V–D', statRating: 'rating', statRanked: 'classé', unranked: 'non classé',
@@ -515,7 +515,7 @@ const TRANSLATIONS = {
     tutTitle7: 'Annoncer « Dutch »',
     tutBody7: "Vous pensez avoir le total le plus bas ? Jouez votre tour puis <strong>annoncez Dutch</strong>. Les autres ont <strong>un dernier tour</strong>, puis toutes les cartes se retournent et les scores sont révélés. Le plus bas gagne — annoncez quand vous êtes sûr !",
     tutTitle8: 'Vous êtes prêt !',
-    tutBody8: '<strong>Créez une partie</strong> et partagez le code avec vos amis, <strong>ajoutez des bots</strong> pour vous entraîner, ou ouvrez le menu 👥 pour choisir un identifiant et ajouter des amis. Amusez-vous !',
+    tutBody8: '<strong>Créez une partie</strong> et partagez le code avec vos amis, <strong>ajoutez des bots</strong> pour vous entraîner, ou ouvrez le menu Amis pour choisir un identifiant et ajouter des amis. Amusez-vous !',
     tutTagBest: '0 — la meilleure !', tutTag1: '1', tutTagWorst: '13 — la pire', tutTagSwap: 'échange', tutTagPeek: 'regard',
     tutTagGive: 'donner', tutTagDiscard: 'défausse', tutTagYourCard: 'votre carte',
   },
@@ -534,7 +534,7 @@ const TRANSLATIONS = {
     roomCodeCopied: 'Code kopiert!', inviteLinkCopied: 'Einladungslink kopiert!',
     recoveryCopied: 'Wiederherstellungscode kopiert!', playingGuest: 'Als Gast — erstelle oder tritt unten einem Spiel bei.',
     enterUserPass: 'Gib Benutzername und Passwort ein.', emailSaved: 'E-Mail gespeichert.',
-    youWon: '🏆 Gewonnen! ({n} Siege)', gameRecorded: 'Spiel gespeichert ({n} gespielt)',
+    youWon: 'Gewonnen! ({n} Siege)', gameRecorded: 'Spiel gespeichert ({n} gespielt)',
     roomShare: 'Raumcode — teile ihn', tapCopy: 'Tippe den Code zum Kopieren', copyInvite: 'Einladungslink kopieren',
     copyLink: 'Link kopieren', inviteMsg: 'Komm in mein Dutch-Spiel — niedrigste Punktzahl gewinnt!',
     addBotTitle: 'Bot hinzufügen', houseRules: 'Hausregeln', cardsEach: 'Karten je Spieler', matchWindowLbl: 'Ablege-Fenster',
@@ -551,8 +551,8 @@ const TRANSLATIONS = {
     hangTight: 'Einen Moment…', donePeeking: 'Fertig',
     drawLbl: 'Stapel', discardLbl: 'Ablage', yourHand: 'Deine Hand', yourHandDutch: 'Deine Hand — du hast Dutch angesagt',
     roomTag: 'Raum {code}',
-    matchingPick: '⏸ Ablegen — wähle eine Karte', playPaused: 'Spiel pausiert',
-    xMatching: '⏸ {name} legt ab', playPausedE: 'Spiel pausiert…',
+    matchingPick: 'Ablegen — wähle eine Karte', playPaused: 'Spiel pausiert',
+    xMatching: '{name} legt ab', playPausedE: 'Spiel pausiert…',
     yourTurnPeek: 'Du darfst ansehen', lookAtCards: 'Sieh dir {n} deiner Karten an ({done}/{n} erledigt)',
     xPeeking: '{name} sieht sich Karten an', everyoneHang: 'Alle anderen, einen Moment…',
     xTurn: '{name} ist dran', finalRound: 'Letzte Runde! {name} hat Dutch angesagt — noch {n} Zug/Züge',
@@ -561,14 +561,14 @@ const TRANSLATIONS = {
     aceChooseMsg: 'Ass: wähle, wer eine verdeckte Karte bekommt', aceResolving: 'Ass wird aufgelöst…',
     endOrDutch: 'Beende deinen Zug — oder sag Dutch an', xFinishing: '{name} beendet den Zug…',
     waitingForX: 'Warte auf {name}…', matchPrompt: 'Ablegen! Tippe eine deiner Karten mit demselben Rang wie die Ablage ({card}). Falsch = Strafkarte.',
-    cancel: 'Abbrechen', xMatchingPaused: '⏸ {name} legt ab — Spiel pausiert',
+    cancel: 'Abbrechen', xMatchingPaused: '{name} legt ab — Spiel pausiert',
     clickOwnCard: 'Tippe oben eine deiner eigenen Karten.', youCanAct: 'Du kannst in {n}s handeln — jeder kann jetzt die Ablage ablegen.',
     jackClickSecond: 'Tippe die zweite Karte zum Tauschen.', jackClickAny: 'Tippe eine beliebige Karte für den Blindtausch.',
     queenClickAny: 'Tippe eine beliebige Karte auf dem Tisch zum Ansehen.',
     tagLeft: 'WEG', tagTurn: 'ZUG', tagOffline: 'OFFLINE',
     roundOver: 'Runde vorbei', allRevealed: 'Alle Karten aufgedeckt', winner: 'SIEGER', ptsUnit: 'Pkt',
     shareResult: 'Teilen', shareWin: 'Teile deinen Sieg', shareSaved: 'Bild gespeichert & Link kopiert!', shareNoResult: 'Kein Ergebnis zum Teilen.',
-    shareWonText: 'Ich habe Dutch mit {total} Punkten gewonnen! 🏆 Niedrigste Punktzahl gewinnt — kostenlos spielen:', sharePlayText: 'Ich spiele Dutch — das Kartenspiel, bei dem die niedrigste Punktzahl gewinnt:',
+    shareWonText: 'Ich habe Dutch mit {total} Punkten gewonnen! Niedrigste Punktzahl gewinnt — kostenlos spielen:', sharePlayText: 'Ich spiele Dutch — das Kartenspiel, bei dem die niedrigste Punktzahl gewinnt:',
     waitingNewRound: 'Warte auf eine neue Runde vom Host…', matchStandings: 'Gesamtstand · {n} Runden',
     yourPeek: 'Dein Blick', queensPeek: 'Blick der Dame', gotIt: 'Verstanden',
     soundTip: 'Ton', leaderboardTip: 'Bestenliste',
@@ -591,9 +591,9 @@ const TRANSLATIONS = {
     leaderboardTitle: 'Bestenliste', loading: 'Lädt…', yourStats: 'Deine Statistik', statWins: 'Siege', statGames: 'Spiele',
     statBestRound: 'beste Runde', statAccuracy: 'Genauigkeit', statRank: 'Rang',
     accuracyExplain: 'Genauigkeit = Anteil deiner Zieh-/Tausch-Entscheidungen, die der beste Zug waren, gemessen an dem, was du damals wusstest.',
-    loginForLb: 'Melde dich an (👥), damit deine Spiele in der Bestenliste zählen.', topPlayers: 'Top-Spieler',
+    loginForLb: 'Melde dich im Freunde-Menü an, damit deine Spiele in der Bestenliste zählen.', topPlayers: 'Top-Spieler',
     lbPlayer: 'Spieler', lbWins: 'Siege', lbAcc: 'Gen', noGames: 'Noch keine Spiele — sei der Erste!',
-    ranked1v1: 'Rangliste 1v1', rankedNeedLogin: 'Melde dich an, um ranked zu spielen — öffne das 👥-Menü.',
+    ranked1v1: 'Rangliste 1v1', rankedNeedLogin: 'Melde dich an, um ranked zu spielen — öffne das Freunde-Menü.',
     rankedTag: 'Rangliste 1v1', rankedRules: 'Standardregeln · Glicko-gewertet',
     rankedWaitOpp: 'Teile den Code — warte auf einen Gegner…',
     ratingCol: 'Wertung', recordCol: 'S–N', statRating: 'Wertung', statRanked: 'ranked', unranked: 'ohne Wertung',
@@ -654,7 +654,7 @@ const TRANSLATIONS = {
     tutTitle7: '„Dutch“ ansagen',
     tutBody7: 'Glaubst du, die niedrigste Summe zu haben? Spiele deinen Zug und <strong>sag Dutch an</strong>. Alle anderen haben <strong>einen letzten Zug</strong>, dann werden alle Karten aufgedeckt und Punkte gezeigt. Niedrigste gewinnt — sag es an, wenn du sicher bist!',
     tutTitle8: 'Du bist bereit!',
-    tutBody8: '<strong>Erstelle ein Spiel</strong> und teile den Code mit Freunden, <strong>füge Bots</strong> zum Üben hinzu, oder öffne das 👥-Menü, um einen Benutzernamen zu wählen und Freunde hinzuzufügen. Viel Spaß!',
+    tutBody8: '<strong>Erstelle ein Spiel</strong> und teile den Code mit Freunden, <strong>füge Bots</strong> zum Üben hinzu, oder öffne das Freunde-Menü, um einen Benutzernamen zu wählen und Freunde hinzuzufügen. Viel Spaß!',
     tutTagBest: '0 — beste!', tutTag1: '1', tutTagWorst: '13 — schlechteste', tutTagSwap: 'tauschen', tutTagPeek: 'ansehen',
     tutTagGive: 'geben', tutTagDiscard: 'Ablage', tutTagYourCard: 'deine Karte',
   },
@@ -673,7 +673,7 @@ const TRANSLATIONS = {
     roomCodeCopied: '房间码已复制！', inviteLinkCopied: '邀请链接已复制！',
     recoveryCopied: '恢复码已复制！', playingGuest: '以访客身份游玩 — 在下方创建或加入游戏。',
     enterUserPass: '请输入用户名和密码。', emailSaved: '邮箱已保存。',
-    youWon: '🏆 你赢了！（{n} 胜）', gameRecorded: '对局已记录（已玩 {n} 局）',
+    youWon: '你赢了！（{n} 胜）', gameRecorded: '对局已记录（已玩 {n} 局）',
     roomShare: '房间码 — 分享给好友', tapCopy: '点击房间码复制', copyInvite: '复制邀请链接',
     copyLink: '复制链接', inviteMsg: '来加入我的 Dutch 牌局 —— 分数最低者获胜！',
     addBotTitle: '添加机器人', houseRules: '房间规则', cardsEach: '每人手牌', matchWindowLbl: '配对窗口',
@@ -690,8 +690,8 @@ const TRANSLATIONS = {
     hangTight: '稍等…', donePeeking: '看好了',
     drawLbl: '牌堆', discardLbl: '弃牌', yourHand: '你的手牌', yourHandDutch: '你的手牌 — 你喊了 Dutch',
     roomTag: '房间 {code}',
-    matchingPick: '⏸ 配对中 — 选一张牌', playPaused: '游戏暂停',
-    xMatching: '⏸ {name} 正在配对', playPausedE: '游戏暂停…',
+    matchingPick: '配对中 — 选一张牌', playPaused: '游戏暂停',
+    xMatching: '{name} 正在配对', playPausedE: '游戏暂停…',
     yourTurnPeek: '轮到你偷看', lookAtCards: '查看你的 {n} 张牌（已看 {done}/{n}）',
     xPeeking: '{name} 正在查看手牌', everyoneHang: '其他人稍等…',
     xTurn: '{name} 的回合', finalRound: '最后一轮！{name} 喊了 Dutch — 还剩 {n} 个回合',
@@ -700,14 +700,14 @@ const TRANSLATIONS = {
     aceChooseMsg: 'A：选择谁获得一张暗牌', aceResolving: '正在结算 A…',
     endOrDutch: '结束你的回合 — 或喊 Dutch', xFinishing: '{name} 正在结束回合…',
     waitingForX: '等待 {name}…', matchPrompt: '配对！点击你与弃牌（{card}）同点数的一张牌。配错 = 罚一张牌。',
-    cancel: '取消', xMatchingPaused: '⏸ {name} 正在配对 — 游戏暂停',
+    cancel: '取消', xMatchingPaused: '{name} 正在配对 — 游戏暂停',
     clickOwnCard: '点击上方你自己的一张牌。', youCanAct: '{n} 秒后可行动 — 现在任何人都可以配对弃牌。',
     jackClickSecond: '点击要交换的第二张牌。', jackClickAny: '点击桌上任意一张牌开始盲换。',
     queenClickAny: '点击桌上任意一张牌偷看。',
     tagLeft: '已离开', tagTurn: '回合', tagOffline: '离线',
     roundOver: '本轮结束', allRevealed: '所有牌已亮出', winner: '胜者', ptsUnit: '分',
     shareResult: '分享战绩', shareWin: '分享你的胜利', shareSaved: '图片已保存，链接已复制！', shareNoResult: '没有可分享的结果。',
-    shareWonText: '我在 Dutch 以 {total} 分获胜！🏆 分数最低者获胜 —— 免费来玩：', sharePlayText: '我正在玩 Dutch —— 分数最低者获胜的卡牌游戏：',
+    shareWonText: '我在 Dutch 以 {total} 分获胜！分数最低者获胜 —— 免费来玩：', sharePlayText: '我正在玩 Dutch —— 分数最低者获胜的卡牌游戏：',
     waitingNewRound: '等待房主开始新一轮…', matchStandings: '总积分榜 · {n} 轮',
     yourPeek: '你的偷看', queensPeek: 'Q 的偷看', gotIt: '知道了',
     soundTip: '声音', leaderboardTip: '排行榜',
@@ -730,9 +730,9 @@ const TRANSLATIONS = {
     leaderboardTitle: '排行榜', loading: '加载中…', yourStats: '你的战绩', statWins: '胜场', statGames: '总场次',
     statBestRound: '最佳单轮', statAccuracy: '准确率', statRank: '排名',
     accuracyExplain: '准确率 = 在你当时已知信息下，你的抽牌/交换决策中属于最佳选择的比例。',
-    loginForLb: '登录（👥）后你的对局才会计入排行榜。', topPlayers: '顶尖玩家',
+    loginForLb: '在好友菜单中登录后你的对局才会计入排行榜。', topPlayers: '顶尖玩家',
     lbPlayer: '玩家', lbWins: '胜场', lbAcc: '准确', noGames: '还没有对局 — 来当第一人吧！',
-    ranked1v1: '排位 1v1', rankedNeedLogin: '登录后可玩排位 — 打开 👥 菜单。',
+    ranked1v1: '排位 1v1', rankedNeedLogin: '登录后可玩排位 — 打开好友菜单。',
     rankedTag: '排位 1v1', rankedRules: '标准规则 · Glicko 计分',
     rankedWaitOpp: '分享房间码 — 等待对手加入…',
     ratingCol: '评分', recordCol: '胜–负', statRating: '评分', statRanked: '排位', unranked: '暂无评分',
@@ -793,7 +793,7 @@ const TRANSLATIONS = {
     tutTitle7: '喊“Dutch”',
     tutBody7: '觉得自己的总分最低了吗？先走完你的回合，然后<strong>喊 Dutch</strong>。其他人各有<strong>最后一个回合</strong>，随后所有牌亮出、公布分数。最低分获胜 —— 有把握时再喊！',
     tutTitle8: '你准备好了！',
-    tutBody8: '<strong>创建一局游戏</strong>并把房间码分享给好友，<strong>添加机器人</strong>来练习，或打开 👥 菜单注册用户名并添加好友。玩得开心！',
+    tutBody8: '<strong>创建一局游戏</strong>并把房间码分享给好友，<strong>添加机器人</strong>来练习，或打开好友菜单注册用户名并添加好友。玩得开心！',
     tutTagBest: '0 — 最好！', tutTag1: '1', tutTagWorst: '13 — 最差', tutTagSwap: '交换', tutTagPeek: '偷看',
     tutTagGive: '给牌', tutTagDiscard: '弃牌', tutTagYourCard: '你的牌',
   },
@@ -801,16 +801,16 @@ const TRANSLATIONS = {
 // Event-log templates (server sends structured {code, ...params}; the client localizes).
 const LOGT = {
   en: {
-    reshuffle: 'Draw pile was empty — reshuffled the discard pile.',
-    matching: '{name} is matching — play paused.', flip: '{name} flipped {card}.',
+    reshuffle: 'Draw pile was empty. Reshuffled the discard pile.',
+    matching: '{name} is matching. Play paused.', flip: '{name} flipped {card}.',
     matched: '{name} matched {card} and dropped a card!',
-    wrongMatch: '{name} tried to match {card} — wrong! Drew a penalty card.',
+    wrongMatch: '{name} tried to match {card}. Wrong! Drew a penalty card.',
     swap: '{name} swapped in {card}, discarded {old}.', dutch: '{name} called Dutch!',
     jack: '{name} used the Jack to blind-swap two cards.',
     queen: "{name} used the Queen to peek at {target}'s card.",
     peekSelf: '{name} peeked at their own card.', peekOther: "{name} peeked at {target}'s card.",
     noGive: 'No cards left to give.', ace: '{name} used the Ace to give {target} a card.',
-    matchExpired: 'Match window expired — play resumes.', autoplay: '{name} was {reason} — auto-playing their turn.',
+    matchExpired: 'Match window expired. Play resumes.', autoplay: '{name} was {reason}. Auto-playing their turn.',
   },
   es: {
     reshuffle: 'El mazo estaba vacío — se rebarajó el descarte.',
@@ -904,12 +904,12 @@ function showLanguageModal(firstTime) {
   const root = document.getElementById('modal-root');
   root.innerHTML = '';
   const box = el(`<div class="overlay" style="z-index:100;"><div class="overlay-box">
-    <h2>🌐 ${t('chooseLanguage')}</h2>
+    <h2>${t('chooseLanguage')}</h2>
     <div class="lang-grid"></div>
   </div></div>`);
   const grid = box.querySelector('.lang-grid');
   LANGS.forEach((L) => {
-    const b = el(`<button class="lang-btn ${L.code === lang ? 'on' : ''}">${L.flag} ${L.name}</button>`);
+    const b = el(`<button class="lang-btn ${L.code === lang ? 'on' : ''}">${L.name}</button>`);
     b.onclick = () => { setLanguage(L.code); root.innerHTML = ''; };
     grid.appendChild(b);
   });
@@ -1091,7 +1091,7 @@ function handleServerMessage(data) {
       const advanced = data.stats.streak > (prof.streak || 0);
       prof.streak = data.stats.streak;
       saveProfile(prof);
-      if (advanced && data.stats.streak >= 2) showToast(`🔥 ${t('streakToast', { n: data.stats.streak })}`);
+      if (advanced && data.stats.streak >= 2) showToast(t('streakToast', { n: data.stats.streak }), false, 'flame');
     }
   } else if (data.type === 'rankedUpdate') {
     lastRankedUpdate = { rating: data.rating, delta: data.delta, won: data.won };
@@ -1114,29 +1114,29 @@ function handleServerMessage(data) {
     friendsState = { friends: data.friends, incoming: data.incoming, outgoing: data.outgoing };
     if (friendsPanelOpen) refreshFriendsPanel(true);
   } else if (data.type === 'referralJoined') {
-    showToast(`🎉 ${t('referralJoined', { n: data.count })}`);
+    showToast(t('referralJoined', { n: data.count }), false, 'user-plus');
     return;
   } else if (data.type === 'welcomeReward') {
-    showToast(`🎁 ${t('welcomeRewardMsg')}`);
+    showToast(t('welcomeRewardMsg'), false, 'gift');
     return;
   } else if (data.type === 'cosmetic') {
     const prof = loadProfile();
     if (data.kind === 'tableFelt') {
       if (prof) { prof.tableFelt = data.id; saveProfile(prof); }
       applyTableFelt(data.id);
-      showToast(`🎨 ${t('backEquipped', { name: t('felt_' + data.id) })}`);
+      showToast(t('backEquipped', { name: t('felt_' + data.id) }), false, 'palette');
     } else if (data.kind === 'emblem') {
       if (prof) { prof.emblem = data.id; saveProfile(prof); }
-      showToast(`🎨 ${t('backEquipped', { name: t('em_' + data.id) })}`);
+      showToast(t('backEquipped', { name: t('em_' + data.id) }), false, 'palette');
     } else {
       if (prof) { prof.cardBack = data.id; saveProfile(prof); }
-      showToast(`🎨 ${t('backEquipped', { name: t('back_' + data.id) })}`);
+      showToast(t('backEquipped', { name: t('back_' + data.id) }), false, 'palette');
     }
     if (lockerOpen) refreshFriendsPanel(true);
     return;
   } else if (data.type === 'achievements') {
     (data.earned || []).forEach((code) => {
-      showToast(`${ACHIEVEMENTS[code] || '🏅'} ${t('achUnlocked')}: ${achName(code)}`);
+      showToast(`${t('achUnlocked')}: ${achName(code)}`, false, ACHIEVEMENTS[code] || 'award');
     });
     return;
   } else if (data.type === 'infoMsg') {
@@ -1152,7 +1152,7 @@ function handleServerMessage(data) {
 
 /* ---------- Utilities ---------- */
 
-const AVATAR_COLORS = ['#e2564f', '#4f6bed', '#2fa66e', '#e8b93f', '#a259e6', '#e67e22', '#17a2b8', '#d63384'];
+const AVATAR_COLORS = ['#5AB0FF', '#FF7A5C', '#33D6BE', '#F2A65A', '#8FA1FF', '#FF68AE', '#FFC54D', '#E59B5A'];
 
 function avatarColor(playerId, state) {
   const idx = state.players.findIndex((p) => p.id === playerId);
@@ -1174,6 +1174,87 @@ function el(html) {
   return div.firstElementChild;
 }
 
+/* ---------- Line icons (Lucide-style: 24x24, 2px stroke, currentColor) ---------- */
+const ICONS = {
+  trophy: '<path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>',
+  users: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+  'user-plus': '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6"/><path d="M22 11h-6"/>',
+  user: '<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
+  chat: '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>',
+  globe: '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
+  volume: '<path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>',
+  'volume-x': '<path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/>',
+  palette: '<circle cx="13.5" cy="6.5" r="1"/><circle cx="17.5" cy="10.5" r="1"/><circle cx="8.5" cy="7.5" r="1"/><circle cx="6.5" cy="12.5" r="1"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.65-.75 1.65-1.69 0-.44-.18-.84-.44-1.13-.29-.29-.44-.65-.44-1.13a1.64 1.64 0 0 1 1.67-1.67h2c3.05 0 5.55-2.5 5.55-5.55C21.97 6.01 17.46 2 12 2Z"/>',
+  smile: '<circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01"/><path d="M15 9h.01"/>',
+  zap: '<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/>',
+  swords: '<path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="m13 19 6-6"/><path d="m16 16 4 4"/><path d="m19 21 2-2"/><path d="M14.5 6.5 18 3h3v3l-3.5 3.5"/><path d="m5 14 4 4"/><path d="m7 17-3 3"/><path d="m3 19 2 2"/>',
+  gift: '<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/>',
+  flame: '<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/>',
+  activity: '<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',
+  share: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98"/><path d="m15.41 6.51-6.82 3.98"/>',
+  link: '<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>',
+  send: '<path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>',
+  at: '<circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/>',
+  x: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+  check: '<path d="M20 6 9 17l-5-5"/>',
+  lock: '<rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+  bot: '<path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/>',
+  eye: '<path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/>',
+  swap: '<path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/>',
+  target: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
+  layers: '<path d="m12 2 10 5-10 5L2 7Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>',
+  award: '<circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/>',
+  star: '<path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01Z"/>',
+  crown: '<path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7Z"/><path d="M5 20h14"/>',
+  gem: '<path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/>',
+  shield: '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1Z"/>',
+  medal: '<path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"/><path d="M11 12 5.12 2.2"/><path d="m13 12 5.88-9.8"/><path d="M8 7h8"/><circle cx="12" cy="17" r="5"/>',
+  leaf: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>',
+  paw: '<circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.05Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/>',
+  spade: '<path d="M5 9c-1.5 1.5-3 3.2-3 5.5A5.5 5.5 0 0 0 7.5 20c1.8 0 3-.5 4.5-2 1.5 1.5 2.7 2 4.5 2a5.5 5.5 0 0 0 5.5-5.5c0-2.3-1.5-4-3-5.5l-7-7Z"/><path d="M12 18v4"/>',
+  feather: '<path d="M12.67 19a2 2 0 0 0 1.42-.59l6.15-6.17a6 6 0 0 0-8.49-8.49L5.59 9.91A2 2 0 0 0 5 11.33V18a1 1 0 0 0 1 1Z"/><path d="M16 8 2 22"/><path d="M17.5 15H9"/>',
+  megaphone: '<path d="m3 11 18-5v12L3 14v-3Z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>',
+  sparkles: '<path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.14-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.14a.5.5 0 0 1 .96 0l1.58 6.14a2 2 0 0 0 1.44 1.44l6.14 1.58a.5.5 0 0 1 0 .96l-6.14 1.58a2 2 0 0 0-1.44 1.44l-1.58 6.14a.5.5 0 0 1-.96 0Z"/>',
+  rocket: '<path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09Z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>',
+  hand: '<path d="M18 11V6a2 2 0 0 0-4 0"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-6-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/>',
+  camera: '<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3Z"/><circle cx="12" cy="13" r="3"/>',
+  help: '<circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>',
+  info: '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
+  alert: '<circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/>',
+  plus: '<path d="M5 12h14"/><path d="M12 5v14"/>',
+  'log-out': '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/>',
+};
+function ico(name, cls) {
+  const p = ICONS[name];
+  if (!p) return '';
+  return `<svg class="ico${cls ? ' ' + cls : ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${p}</svg>`;
+}
+const BRAND_MARK = '<span class="brand-mark" aria-hidden="true">&spades;</span>';
+
+// Count a number up (or down) inside node, then settle. flash: 'up' | 'down' | null.
+const prefersReducedMotion = () => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
+function countUp(node, from, to, opts) {
+  if (!node) return;
+  const o = opts || {};
+  const fmt = o.format || ((n) => String(n));
+  node.classList.add('score-num');
+  if (o.flash) node.classList.add(o.flash === 'up' ? 'flash-up' : 'flash-down');
+  const settle = () => { node.textContent = fmt(to); setTimeout(() => node.classList.remove('flash-up', 'flash-down'), 450); };
+  if (from === to || prefersReducedMotion()) { settle(); return; }
+  const dur = Math.min(900, 300 + Math.abs(to - from) * 12);
+  const delay = o.delay || 0;
+  node.textContent = fmt(from);
+  setTimeout(() => {
+    const t0 = performance.now();
+    (function step(now) {
+      const k = Math.min(1, (now - t0) / dur);
+      const e = 1 - Math.pow(1 - k, 3);
+      node.textContent = fmt(Math.round(from + (to - from) * e));
+      if (k < 1) requestAnimationFrame(step); else settle();
+    })(t0);
+  }, delay);
+}
+
 function escapeHtml(str) {
   const d = document.createElement('div');
   d.textContent = str == null ? '' : String(str);
@@ -1182,17 +1263,17 @@ function escapeHtml(str) {
 
 // Glicko rating -> visible rank tier (only for players who've played ranked).
 const RANK_TIERS = [
-  { min: 2000, key: 'tierMaster', cls: 'master', icon: '👑' },
-  { min: 1850, key: 'tierDiamond', cls: 'diamond', icon: '💎' },
-  { min: 1700, key: 'tierPlatinum', cls: 'platinum', icon: '🛡️' },
-  { min: 1550, key: 'tierGold', cls: 'gold', icon: '🥇' },
-  { min: 1400, key: 'tierSilver', cls: 'silver', icon: '🥈' },
-  { min: -Infinity, key: 'tierBronze', cls: 'bronze', icon: '🥉' },
+  { min: 2000, key: 'tierMaster', cls: 'master', icon: 'crown' },
+  { min: 1850, key: 'tierDiamond', cls: 'diamond', icon: 'gem' },
+  { min: 1700, key: 'tierPlatinum', cls: 'platinum', icon: 'shield' },
+  { min: 1550, key: 'tierGold', cls: 'gold', icon: 'medal' },
+  { min: 1400, key: 'tierSilver', cls: 'silver', icon: 'medal' },
+  { min: -Infinity, key: 'tierBronze', cls: 'bronze', icon: 'medal' },
 ];
 function tierBadge(rating) {
   if (rating == null) return '';
   const tier = RANK_TIERS.find((x) => rating >= x.min);
-  return `<span class="tier-badge ${tier.cls}">${tier.icon} ${escapeHtml(t(tier.key))}</span>`;
+  return `<span class="tier-badge ${tier.cls}">${ico(tier.icon)} ${escapeHtml(t(tier.key))}</span>`;
 }
 
 // Unlockable card-back skins. `unlock(stats, achCount)` mirrors the server's
@@ -1233,11 +1314,16 @@ function applyTableFelt(id) {
   root.classList.add('felt-' + ok);
 }
 
-// Player emblems — an emoji shown in your avatar to everyone at the table
-// ('default' keeps your name initial). Mirrors EMBLEMS in server.py.
-const EMBLEM_GLYPH = {
-  default: '', clover: '🍀', gift: '🎁', star: '⭐', fox: '🦊', joker: '🃏', crown: '👑', dragon: '🐉',
+// Player emblems: a line icon shown in your avatar to everyone at the table
+// ('default' keeps your name initial). Ids mirror EMBLEMS in server.py and must not change.
+const EMBLEM_ICON = {
+  default: '', clover: 'leaf', gift: 'gift', star: 'star', fox: 'paw', joker: 'spade', crown: 'crown', dragon: 'flame',
 };
+function fillAvatar(a, emblem, name) {
+  const icon = emblem && emblem !== 'default' ? EMBLEM_ICON[emblem] : '';
+  if (icon) { a.innerHTML = ico(icon); a.classList.add('has-emblem'); }
+  else a.textContent = initials(name);
+}
 const EMBLEMS = [
   { id: 'default', unlock: () => true,                    req: 'emReqDefault' },
   { id: 'clover',  unlock: (s) => (s.games || 0) >= 3,     req: 'emReqClover' },
@@ -1251,10 +1337,10 @@ const EMBLEMS = [
 
 // Achievement code -> icon; the name comes from t('ach_' + code).
 const ACHIEVEMENTS = {
-  first_win: '🏆', red_king: '👑', perfect_round: '🎯', shed3: '🃏', power3: '⚡',
-  low_score: '🪶', dutch_win: '📣', ranked_win: '⚔️', veteran: '🎖️',
-  invite_1: '🎁', invite_5: '🤝', invite_10: '🌟',
-  streak_3: '🔥', streak_7: '☄️', streak_30: '💎', welcomed: '👋',
+  first_win: 'trophy', red_king: 'crown', perfect_round: 'target', shed3: 'layers', power3: 'zap',
+  low_score: 'feather', dutch_win: 'megaphone', ranked_win: 'swords', veteran: 'medal',
+  invite_1: 'gift', invite_5: 'user-plus', invite_10: 'sparkles',
+  streak_3: 'flame', streak_7: 'rocket', streak_30: 'gem', welcomed: 'hand',
 };
 function achName(code) { return t('ach_' + code); }
 function achDesc(code) { return t('achd_' + code); }
@@ -1318,9 +1404,7 @@ function avatarEl(playerId, state, sizeClass) {
   const p = state.players.find((pl) => pl.id === playerId);
   const a = el(`<div class="avatar ${sizeClass || ''}"></div>`);
   a.style.background = avatarColor(playerId, state);
-  const glyph = p && p.emblem && p.emblem !== 'default' ? EMBLEM_GLYPH[p.emblem] : '';
-  if (glyph) { a.textContent = glyph; a.classList.add('has-emblem'); }
-  else a.textContent = initials(p ? p.name : '?');
+  fillAvatar(a, p && p.emblem, p ? p.name : '?');
   return a;
 }
 
@@ -1347,9 +1431,10 @@ function cardEmpty(sizeClass) {
   return el(`<div class="card empty ${sizeClass}"></div>`);
 }
 
-function showToast(message, isError) {
+function showToast(message, isError, icon) {
   const root = document.getElementById('toast-root');
-  const t = el(`<div class="toast ${isError ? 'error' : ''}">${escapeHtml(message)}</div>`);
+  const name = icon || (isError ? 'alert' : 'info');
+  const t = el(`<div class="toast ${isError ? 'error' : ''}">${ico(name)}<span>${escapeHtml(message)}</span></div>`);
   root.appendChild(t);
   setTimeout(() => { t.style.opacity = '0'; t.style.transition = 'opacity 0.3s ease'; }, 2400);
   setTimeout(() => t.remove(), 2800);
@@ -1384,7 +1469,7 @@ function showInviteToast(fromUsername, code) {
   const toast = el(`<div class="toast invite">
     <span>${escapeHtml(t('invitedYou', { name: fromUsername }))} <strong>${escapeHtml(code)}</strong></span>
     <button class="btn-gold" id="inv-join">${escapeHtml(t('joinBtn'))}</button>
-    <button class="btn-ghost" id="inv-close">✕</button>
+    <button class="btn-ghost" id="inv-close" aria-label="Close">${ico('x')}</button>
   </div>`);
   toast.querySelector('#inv-join').onclick = () => {
     const prof = loadProfile();
@@ -1400,13 +1485,13 @@ function showInviteToast(fromUsername, code) {
 
 function friendsFab() {
   const incoming = friendsState ? friendsState.incoming.length : 0;
-  const fab = el(`<button class="friends-fab" aria-label="${t('friends')}" title="${t('friends')}">👥${incoming ? `<span class="fab-badge">${incoming}</span>` : ''}</button>`);
+  const fab = el(`<button class="friends-fab" aria-label="${t('friends')}" title="${t('friends')}">${ico('users')}${incoming ? `<span class="fab-badge">${incoming}</span>` : ''}</button>`);
   fab.onclick = () => { friendsPanelOpen = !friendsPanelOpen; leaderboardOpen = false; chatOpen = false; refreshFriendsPanel(); };
   return fab;
 }
 
 function chatFab() {
-  const fab = el(`<button class="chat-fab" aria-label="${escapeHtml(t('chat'))}" title="${escapeHtml(t('chat'))}">💬${chatUnread ? `<span class="fab-badge">${chatUnread}</span>` : ''}</button>`);
+  const fab = el(`<button class="chat-fab" aria-label="${escapeHtml(t('chat'))}" title="${escapeHtml(t('chat'))}">${ico('chat')}${chatUnread ? `<span class="fab-badge">${chatUnread}</span>` : ''}</button>`);
   fab.onclick = () => {
     chatOpen = !chatOpen;
     if (chatOpen) { chatUnread = 0; friendsPanelOpen = false; leaderboardOpen = false; }
@@ -1449,7 +1534,7 @@ function renderChat() {
   overlay.onclick = (e) => { if (e.target === overlay) { chatOpen = false; refreshFriendsPanel(); } };
   const drawer = el(`<div class="friends-drawer"></div>`);
   overlay.appendChild(drawer);
-  const header = el(`<div class="row between"><h2 style="margin:0; font-size:1.2rem;">💬 ${t('chat')}</h2><button class="btn-ghost" style="padding:6px 12px;">✕</button></div>`);
+  const header = el(`<div class="row between"><h2 style="margin:0; font-size:1.25rem;">${ico('chat')} ${t('chat')}</h2><button class="btn-ghost drawer-close" aria-label="Close">${ico('x')}</button></div>`);
   header.querySelector('button').onclick = () => { chatOpen = false; refreshFriendsPanel(); };
   drawer.appendChild(header);
 
@@ -1506,9 +1591,7 @@ function profileAvatar(username, emblem) {
   let h = 0;
   for (const c of (username || '?')) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   a.style.background = AVATAR_COLORS[h % AVATAR_COLORS.length];
-  const g = EMBLEM_GLYPH[emblem];
-  if (g) { a.textContent = g; a.classList.add('has-emblem'); }
-  else a.textContent = initials(username);
+  fillAvatar(a, emblem, username);
   return a;
 }
 
@@ -1540,9 +1623,9 @@ function renderProfileModal(p) {
     [t('statWins'), s.wins || 0],
     [t('statGames'), s.games || 0],
     ...(s.ranked_games ? [[t('statRanked'), `${s.ranked_wins}–${s.ranked_games - s.ranked_wins}`]] : []),
-    [t('statBestRound'), s.best_score == null ? '—' : s.best_score],
-    [t('statAccuracy'), s.accuracy == null ? '—' : s.accuracy + '%'],
-    ...(s.streak ? [['🔥 ' + t('statStreak'), s.streak]] : []),
+    [t('statBestRound'), s.best_score == null ? '–' : s.best_score],
+    [t('statAccuracy'), s.accuracy == null ? '–' : s.accuracy + '%'],
+    ...(s.streak ? [[t('statStreak'), s.streak]] : []),
   ];
   const grid = el(`<div class="profile-grid"></div>`);
   rows.forEach(([k, v]) => grid.appendChild(el(`<div class="profile-stat"><span>${escapeHtml(String(k))}</span><strong>${escapeHtml(String(v))}</strong></div>`)));
@@ -1551,7 +1634,7 @@ function renderProfileModal(p) {
   card.appendChild(el(`<div class="section-label" style="margin-top:12px;">${escapeHtml(t('achievementsLabel'))}</div>`));
   if (p.achievements && p.achievements.length) {
     const wrap = el(`<div class="ach-list"></div>`);
-    p.achievements.forEach((code) => wrap.appendChild(el(`<span class="ach-badge" title="${escapeHtml(achName(code))}">${ACHIEVEMENTS[code] || '🏅'} ${escapeHtml(achName(code))}</span>`)));
+    p.achievements.forEach((code) => wrap.appendChild(el(`<span class="ach-badge" title="${escapeHtml(achName(code))}">${ico(ACHIEVEMENTS[code] || 'award')} ${escapeHtml(achName(code))}</span>`)));
     card.appendChild(wrap);
   } else {
     card.appendChild(el(`<div class="help-text" style="margin-top:4px;">${escapeHtml(t('noAchievements'))}</div>`));
@@ -1649,7 +1732,7 @@ function renderFriendsPanel() {
   const drawer = el(`<div class="friends-drawer"></div>`);
   overlay.appendChild(drawer);
 
-  const header = el(`<div class="row between"><h2 style="margin:0; font-size:1.2rem;">${escapeHtml(t('friends'))}</h2><button class="btn-ghost" style="padding:6px 12px;">✕</button></div>`);
+  const header = el(`<div class="row between"><h2 style="margin:0; font-size:1.25rem;">${ico('users')} ${escapeHtml(t('friends'))}</h2><button class="btn-ghost drawer-close" aria-label="Close">${ico('x')}</button></div>`);
   header.querySelector('button').onclick = () => { friendsPanelOpen = false; refreshFriendsPanel(); };
   drawer.appendChild(header);
 
@@ -1701,7 +1784,7 @@ function renderFriendsPanel() {
       const row = el(`<div class="friend-row">
         <span class="grow">${escapeHtml(u.username)}</span>
         <button class="btn-gold" style="padding:6px 12px;">${escapeHtml(t('accept'))}</button>
-        <button class="btn-ghost" style="padding:6px 10px;">✕</button>
+        <button class="btn-ghost" style="padding:6px 10px;" aria-label="Close">${ico('x')}</button>
       </div>`);
       const [acceptBtn, declineBtn] = row.querySelectorAll('button');
       acceptBtn.onclick = () => sendMsg({ type: 'friendRespond', userId: u.id, accept: true });
@@ -1715,7 +1798,7 @@ function renderFriendsPanel() {
     fs.outgoing.forEach((u) => {
       const row = el(`<div class="friend-row">
         <span class="grow">${escapeHtml(u.username)}</span>
-        <button class="btn-ghost" style="padding:6px 10px;" title="${escapeHtml(t('cancelRequest'))}">✕</button>
+        <button class="btn-ghost" style="padding:6px 10px;" title="${escapeHtml(t('cancelRequest'))}" aria-label="${escapeHtml(t('cancelRequest'))}">${ico('x')}</button>
       </div>`);
       row.querySelector('button').onclick = () => sendMsg({ type: 'friendRemove', userId: u.id });
       drawer.appendChild(row);
@@ -1732,7 +1815,7 @@ function renderFriendsPanel() {
       <span class="online-dot ${u.online ? '' : 'off'}"></span>
       <span class="grow">${escapeHtml(u.username)}</span>
       ${canInvite && u.online ? `<button class="btn-blue" style="padding:6px 12px;">${escapeHtml(t('invite'))}</button>` : ''}
-      <button class="btn-ghost" style="padding:6px 10px;" title="${escapeHtml(t('unfriend'))}">✕</button>
+      <button class="btn-ghost" style="padding:6px 10px;" title="${escapeHtml(t('unfriend'))}" aria-label="${escapeHtml(t('unfriend'))}">${ico('x')}</button>
     </div>`);
     const btns = row.querySelectorAll('button');
     if (canInvite && u.online) {
@@ -1754,23 +1837,23 @@ function renderFriendsPanel() {
 /* ---------- Tutorial ---------- */
 
 function helpFab() {
-  const fab = el(`<button class="help-fab" aria-label="${t('howToPlay')}" title="${t('howToPlay')}">?</button>`);
+  const fab = el(`<button class="help-fab" aria-label="${t('howToPlay')}" title="${t('howToPlay')}">${ico('help')}</button>`);
   fab.onclick = () => openTutorial();
   return fab;
 }
 
 function langFab() {
-  const fab = el(`<button class="lang-fab" aria-label="${t('language')}" title="${t('language')}">🌐</button>`);
+  const fab = el(`<button class="lang-fab" aria-label="${t('language')}" title="${t('language')}">${ico('globe')}</button>`);
   fab.onclick = () => showLanguageModal(false);
   return fab;
 }
 
 function soundFab() {
-  const fab = el(`<button class="sound-fab" aria-label="${escapeHtml(t('soundTip'))}" title="${escapeHtml(t('soundTip'))}">${sound.enabled ? '🔊' : '🔇'}</button>`);
+  const fab = el(`<button class="sound-fab" aria-label="${escapeHtml(t('soundTip'))}" title="${escapeHtml(t('soundTip'))}" aria-pressed="${sound.enabled}">${ico(sound.enabled ? 'volume' : 'volume-x')}</button>`);
   fab.onclick = () => {
     sound.setEnabled(!sound.enabled);
     if (sound.enabled) { sound.unlock(); sound.play('turn'); }
-    fab.textContent = sound.enabled ? '🔊' : '🔇';
+    fab.innerHTML = ico(sound.enabled ? 'volume' : 'volume-x'); fab.setAttribute('aria-pressed', String(sound.enabled));
   };
   return fab;
 }
@@ -1778,7 +1861,7 @@ function soundFab() {
 /* ---------- Leaderboard ---------- */
 
 function leaderboardFab() {
-  const fab = el(`<button class="lb-fab" aria-label="${escapeHtml(t('leaderboardTip'))}" title="${escapeHtml(t('leaderboardTip'))}">🏆</button>`);
+  const fab = el(`<button class="lb-fab" aria-label="${escapeHtml(t('leaderboardTip'))}" title="${escapeHtml(t('leaderboardTip'))}">${ico('trophy')}</button>`);
   fab.onclick = () => { leaderboardOpen = true; friendsPanelOpen = false; chatOpen = false; leaderboardData = null; sendMsg({ type: 'getLeaderboard' }); refreshFriendsPanel(); };
   return fab;
 }
@@ -1788,7 +1871,7 @@ function renderLeaderboardRoot() { refreshFriendsPanel(true); }
 /* ---------- Locker (cosmetics) ---------- */
 
 function lockerFab() {
-  const fab = el(`<button class="locker-fab" aria-label="${escapeHtml(t('lockerTip'))}" title="${escapeHtml(t('lockerTip'))}">🎨</button>`);
+  const fab = el(`<button class="locker-fab" aria-label="${escapeHtml(t('lockerTip'))}" title="${escapeHtml(t('lockerTip'))}">${ico('palette')}</button>`);
   fab.onclick = () => openLocker();
   return fab;
 }
@@ -1813,7 +1896,7 @@ function renderLocker() {
   const drawer = el(`<div class="friends-drawer"></div>`);
   overlay.appendChild(drawer);
 
-  const header = el(`<div class="row between"><h2 style="margin:0; font-size:1.2rem;">🎨 ${escapeHtml(t('lockerTitle'))}</h2><button class="btn-ghost" style="padding:6px 12px;">✕</button></div>`);
+  const header = el(`<div class="row between"><h2 style="margin:0; font-size:1.25rem;">${ico('palette')} ${escapeHtml(t('lockerTitle'))}</h2><button class="btn-ghost drawer-close" aria-label="Close">${ico('x')}</button></div>`);
   header.querySelector('button').onclick = () => { lockerOpen = false; refreshFriendsPanel(); };
   drawer.appendChild(header);
 
@@ -1844,9 +1927,9 @@ function renderLocker() {
       const cell = el(`<div class="back-option ${isUnlocked ? '' : 'locked'} ${isOn ? 'equipped' : ''}"></div>`);
       cell.appendChild(preview(o.id));
       cell.appendChild(el(`<div class="back-name">${escapeHtml(t(nameKey + o.id))}</div>`));
-      if (isOn) cell.appendChild(el(`<div class="back-tag on">✓ ${escapeHtml(t('backEquippedTag'))}</div>`));
+      if (isOn) cell.appendChild(el(`<div class="back-tag on">${ico('check')} ${escapeHtml(t('backEquippedTag'))}</div>`));
       else if (isUnlocked) cell.appendChild(el(`<div class="back-tag">${escapeHtml(t('backEquip'))}</div>`));
-      else cell.appendChild(el(`<div class="back-tag lock">🔒 ${escapeHtml(t(o.req))}</div>`));
+      else cell.appendChild(el(`<div class="back-tag lock">${ico('lock')} ${escapeHtml(t(o.req))}</div>`));
       if (isUnlocked && !isOn) {
         const equip = () => sendMsg({ type: 'setCosmetic', kind, id: o.id });
         cell.classList.add('selectable');
@@ -1866,9 +1949,9 @@ function renderLocker() {
   ACHIEVEMENT_LIST.forEach((a) => {
     const earned = earnedSet.has(a.code);
     const item = el(`<div class="ach-item ${earned ? 'earned' : 'locked'}"></div>`);
-    item.appendChild(el(`<div class="ach-ico">${earned ? (ACHIEVEMENTS[a.code] || '🏅') : '🔒'}</div>`));
+    item.appendChild(el(`<div class="ach-ico">${earned ? ico(ACHIEVEMENTS[a.code] || 'award') : ico('lock')}</div>`));
     const body = el(`<div class="ach-body"></div>`);
-    body.appendChild(el(`<div class="ach-title">${escapeHtml(achName(a.code))}${earned ? ' <span class="ach-check">✓</span>' : ''}</div>`));
+    body.appendChild(el(`<div class="ach-title">${escapeHtml(achName(a.code))}${earned ? ` <span class="ach-check" aria-label="${escapeHtml(t('backEquippedTag'))}">${ico('check')}</span>` : ''}</div>`));
     body.appendChild(el(`<div class="ach-desc">${escapeHtml(achDesc(a.code))}</div>`));
     if (!earned && a.prog) {
       const p = a.prog(s);
@@ -1887,9 +1970,7 @@ function renderLocker() {
     label: 'emblemsLabel', hint: 'emblemsHint',
     preview: (id) => {
       const a = el(`<div class="avatar lg emblem-preview"></div>`);
-      const g = EMBLEM_GLYPH[id];
-      if (g) { a.textContent = g; a.classList.add('has-emblem'); }
-      else { a.textContent = initials(prof.username); }
+      fillAvatar(a, id, prof.username);
       return a;
     },
   });
@@ -1912,7 +1993,7 @@ function renderLeaderboard() {
   const drawer = el(`<div class="friends-drawer"></div>`);
   overlay.appendChild(drawer);
 
-  const header = el(`<div class="row between"><h2 style="margin:0; font-size:1.2rem;">🏆 ${escapeHtml(t('leaderboardTitle'))}</h2><button class="btn-ghost" style="padding:6px 12px;">✕</button></div>`);
+  const header = el(`<div class="row between"><h2 style="margin:0; font-size:1.25rem;">${ico('trophy')} ${escapeHtml(t('leaderboardTitle'))}</h2><button class="btn-ghost drawer-close" aria-label="Close">${ico('x')}</button></div>`);
   header.querySelector('button').onclick = () => { leaderboardOpen = false; renderLeaderboardRoot(); };
   drawer.appendChild(header);
 
@@ -1932,10 +2013,10 @@ function renderLeaderboard() {
         ${s.rank ? `<span>${escapeHtml(t('statRank'))} <strong>#${s.rank}</strong></span>` : ''}
         <span><strong>${s.wins}</strong> ${escapeHtml(t('statWins'))}</span>
         <span><strong>${s.games}</strong> ${escapeHtml(t('statGames'))}</span>
-        ${s.streak ? `<span>🔥 <strong>${s.streak}</strong> ${escapeHtml(t('statStreak'))}${s.best_streak > s.streak ? ` <span class="hist-players">${escapeHtml(t('statStreakBest', { n: s.best_streak }))}</span>` : ''}</span>` : ''}
-        ${s.referrals ? `<span>🎁 <strong>${s.referrals}</strong> ${escapeHtml(t('statInvited'))}</span>` : ''}
-        <span>${escapeHtml(t('statBestRound'))} <strong>${s.best_score == null ? '—' : s.best_score}</strong></span>
-        <span>${escapeHtml(t('statAccuracy'))} <strong>${s.accuracy == null ? '—' : s.accuracy + '%'}</strong></span>
+        ${s.streak ? `<span>${ico('flame')} <strong>${s.streak}</strong> ${escapeHtml(t('statStreak'))}${s.best_streak > s.streak ? ` <span class="hist-players">${escapeHtml(t('statStreakBest', { n: s.best_streak }))}</span>` : ''}</span>` : ''}
+        ${s.referrals ? `<span>${ico('gift')} <strong>${s.referrals}</strong> ${escapeHtml(t('statInvited'))}</span>` : ''}
+        <span>${escapeHtml(t('statBestRound'))} <strong>${s.best_score == null ? '–' : s.best_score}</strong></span>
+        <span>${escapeHtml(t('statAccuracy'))} <strong>${s.accuracy == null ? '–' : s.accuracy + '%'}</strong></span>
       </div>
       <div class="help-text" style="margin-top:8px;">${escapeHtml(t('accuracyExplain'))}</div>
     </div>`));
@@ -1948,7 +2029,7 @@ function renderLeaderboard() {
     drawer.appendChild(el(`<div class="section-label" style="margin-top:12px;">${escapeHtml(t('achievementsLabel'))}</div>`));
     const wrap = el(`<div class="ach-list"></div>`);
     leaderboardData.achievements.forEach((code) => {
-      wrap.appendChild(el(`<span class="ach-badge" title="${escapeHtml(achName(code))}">${ACHIEVEMENTS[code] || '🏅'} ${escapeHtml(achName(code))}</span>`));
+      wrap.appendChild(el(`<span class="ach-badge" title="${escapeHtml(achName(code))}">${ico(ACHIEVEMENTS[code] || 'award')} ${escapeHtml(achName(code))}</span>`));
     });
     drawer.appendChild(wrap);
   }
@@ -1968,11 +2049,11 @@ function renderLeaderboard() {
         } else {
           right = `<span class="hist-players">${g.players}p</span>`;
         }
-        const place = g.won ? '🏆' : (g.placement ? '#' + g.placement : '');
+        const place = g.won ? ico('trophy') : (g.placement ? '#' + g.placement : '');
         const chips = [];
-        if (g.accuracy != null) chips.push(`<span title="${escapeHtml(t('statAccuracy'))}">🎯 ${g.accuracy}%</span>`);
-        chips.push(`<span title="${escapeHtml(t('histShed'))}">🃏 ${g.shed || 0}</span>`);
-        chips.push(`<span title="${escapeHtml(t('histPowers'))}">⚡ ${g.powers || 0}</span>`);
+        if (g.accuracy != null) chips.push(`<span title="${escapeHtml(t('statAccuracy'))}">${ico('target')} ${g.accuracy}%</span>`);
+        chips.push(`<span title="${escapeHtml(t('histShed'))}">${ico('layers')} ${g.shed || 0}</span>`);
+        chips.push(`<span title="${escapeHtml(t('histPowers'))}">${ico('zap')} ${g.powers || 0}</span>`);
         list.appendChild(el(`<div class="hist-item ${g.won ? 'won' : ''}">
           <div class="hist-row">
             <span class="hist-when">${escapeHtml(relTime(g.playedAt))}</span>
@@ -2030,9 +2111,9 @@ function renderLeaderboard() {
       table.appendChild(el(`<div class="help-text" style="padding:10px;">${escapeHtml(t('noGames'))}</div>`));
     }
     board.forEach((r, i) => {
-      const record = r.ranked_games ? `${r.ranked_wins}–${r.ranked_games - r.ranked_wins}` : '—';
+      const record = r.ranked_games ? `${r.ranked_wins}–${r.ranked_games - r.ranked_wins}` : '–';
       const tier = r.rating == null ? null : RANK_TIERS.find((x) => r.rating >= x.min);
-      const ratingCell = tier ? `${tier.icon} ${r.rating}` : '—';
+      const ratingCell = tier ? `<span class="tier-badge ${tier.cls}">${ico(tier.icon)} ${r.rating}</span>` : '–';
       const row = el(`<div class="lb-row lb-clickable ${mineRow(r.username) ? 'me' : ''}" title="${escapeHtml(t('viewProfile'))}">
         <span class="lb-rank">${i + 1}</span>
         <span class="grow">${escapeHtml(r.username)}</span>
@@ -2188,7 +2269,7 @@ function renderTutorialRoot() {
   overlay.onclick = (e) => { if (e.target === overlay) closeTutorial(); };
 
   const box = el(`<div class="tutorial-box"></div>`);
-  const skip = el(`<button class="tutorial-skip" title="${escapeHtml(t('tutClose'))}">✕</button>`);
+  const skip = el(`<button class="tutorial-skip" title="${escapeHtml(t('tutClose'))}" aria-label="${escapeHtml(t('tutClose'))}">${ico('x')}</button>`);
   skip.onclick = () => closeTutorial();
   box.appendChild(skip);
   box.appendChild(el(`<div class="tutorial-step">${escapeHtml(t('tutStep', { n: tutorialIndex + 1, total: TUTORIAL_PAGES.length }))}</div>`));
@@ -2294,13 +2375,13 @@ function detectPowers(state) {
 function cellFx(pid, i) {
   if (recentJack && ((recentJack.a.playerId === pid && recentJack.a.cellIndex === i) ||
                      (recentJack.b.playerId === pid && recentJack.b.cellIndex === i))) {
-    return { cls: 'fx-jack', badge: '⇄' };
+    return { cls: 'fx-jack', badge: ico('swap'), label: 'Swapped' };
   }
   if (recentQueen && recentQueen.playerId === pid && recentQueen.cellIndex === i) {
-    return { cls: 'fx-queen', badge: '👁' };
+    return { cls: 'fx-queen', badge: ico('eye'), label: 'Peeked' };
   }
   if (recentAce && recentAce.playerId === pid && recentAce.cellIndex === i) {
-    return { cls: 'fx-ace', badge: '+' };
+    return { cls: 'fx-ace', badge: ico('plus'), label: 'Card given' };
   }
   return null;
 }
@@ -2309,7 +2390,7 @@ function applyCellFx(cardEl, pid, i) {
   const fx = cellFx(pid, i);
   if (fx) {
     cardEl.classList.add(fx.cls);
-    cardEl.appendChild(el(`<span class="cell-badge ${fx.cls}-badge">${fx.badge}</span>`));
+    cardEl.appendChild(el(`<span class="cell-badge ${fx.cls}-badge" title="${fx.label}">${fx.badge}</span>`));
   }
 }
 
@@ -2392,7 +2473,7 @@ function flyFlip(card) {
 /* ---------- Emotes ---------- */
 
 function emoteFab() {
-  const fab = el(`<button class="emote-fab" aria-label="React" title="React">😀</button>`);
+  const fab = el(`<button class="emote-fab" aria-label="React" title="React">${ico('smile')}</button>`);
   fab.onclick = (e) => { e.stopPropagation(); sound.unlock(); toggleEmotePicker(); };
   return fab;
 }
@@ -2509,7 +2590,8 @@ function leaveRoom() {
 }
 
 function leaveBtn(label) {
-  const b = el(`<button class="btn-ghost leave-btn">${label || 'Leave'}</button>`);
+  const text = label || 'Leave';
+  const b = el(`<button class="btn-ghost leave-btn" aria-label="${escapeHtml(text)}">${ico('log-out')}<span class="lbl">${escapeHtml(text)}</span></button>`);
   b.onclick = leaveRoom;
   return b;
 }
@@ -2528,13 +2610,13 @@ function flashDutch(name) {
 function launchConfetti() {
   sound.play('win');
   const root = document.getElementById('fx-root');
-  if (!root) return;
+  if (!root || prefersReducedMotion()) return;
   const canvas = el(`<canvas class="confetti-canvas"></canvas>`);
   root.appendChild(canvas);
   const ctx = canvas.getContext('2d');
   const W = canvas.width = window.innerWidth;
   const H = canvas.height = window.innerHeight;
-  const colors = ['#e8b93f', '#3ddc84', '#4f6bed', '#e2564f', '#a259e6', '#ffffff'];
+  const colors = ['#6F93D6', '#5AB0FF', '#33D6BE', '#FF68AE', '#F2A65A', '#F2F3F0'];
   const N = Math.min(160, Math.floor(W / 5));
   const parts = [];
   for (let i = 0; i < N; i++) {
@@ -2598,11 +2680,19 @@ function render() {
     app.appendChild(renderTable(latestState));
   }
 
-  app.appendChild(friendsFab());
-  app.appendChild(leaderboardFab());
-  app.appendChild(lockerFab());
-  app.appendChild(soundFab());
-  if (onLanding || inLobby) { app.appendChild(helpFab()); app.appendChild(langFab()); }
+  // One sticky bar: the table's own top bar in game, a plain app bar elsewhere.
+  let bar = app.querySelector('.top-bar');
+  if (!bar) {
+    bar = el(`<header class="app-bar"><div class="brand-mini">${BRAND_MARK}<span class="brand-word">Dutch</span></div></header>`);
+    app.prepend(bar);
+  }
+  const actions = el(`<div class="app-bar-actions"></div>`);
+  if (onLanding || inLobby) { actions.appendChild(helpFab()); actions.appendChild(langFab()); }
+  actions.appendChild(soundFab());
+  actions.appendChild(lockerFab());
+  actions.appendChild(leaderboardFab());
+  actions.appendChild(friendsFab());
+  bar.appendChild(actions);
   if (latestState && latestState.code) { app.appendChild(emoteFab()); app.appendChild(chatFab()); }
   else { document.getElementById('emote-picker')?.remove(); }  // clear a stale picker after leaving a game
   if (onLanding) startPublicRoomsPoll(); else stopPublicRoomsPoll();
@@ -2625,7 +2715,7 @@ function render() {
 
 let toastedDisconnect = false;
 function showToastOnce() {
-  if (!toastedDisconnect) { toastedDisconnect = true; showToast('Connection lost — reconnecting…', true); }
+  if (!toastedDisconnect) { toastedDisconnect = true; showToast('Connection lost. Reconnecting…', true); }
 }
 window.addEventListener('online', () => {});
 
@@ -2634,8 +2724,8 @@ window.addEventListener('online', () => {});
 function renderLanding() {
   const wrap = el(`<div class="landing-wrap">
     <div class="brand">
-      <div class="suits">&spades; &hearts; &clubs; &diams;</div>
-      <h1>DUTCH</h1>
+      <div class="suits" aria-hidden="true">&spades; &hearts; &clubs; &diams;</div>
+      <h1><span class="hl-pill">Dutch</span></h1>
       <div class="tagline">${escapeHtml(t('tagline'))}</div>
       <div class="aka-line">${escapeHtml(t('akaLine'))}</div>
     </div>
@@ -2646,23 +2736,23 @@ function renderLanding() {
       let ref = null;
       try { ref = localStorage.getItem('dutchRef'); } catch (e) {}
       return (ref && !(a && a.username))
-        ? `<button class="ref-nudge" id="ref-nudge">🎁 ${escapeHtml(t('refNudge', { name: ref }))}</button>` : '';
+        ? `<button class="ref-nudge" id="ref-nudge">${ico('gift', 'ico-lg')}<span>${escapeHtml(t('refNudge', { name: ref }))}</span></button>` : '';
     })()}
     ${(() => { const a = loadProfile(); return a && a.username
-      ? `<button class="account-cta signed" id="account-cta">👤 ${escapeHtml(t('signedInAs'))} <strong>${escapeHtml(a.username)}</strong></button>`
-      : `<button class="account-cta" id="account-cta"><span class="account-cta-main">👤 ${escapeHtml(t('authCta'))}</span><span class="account-cta-sub">${escapeHtml(t('authCtaSub'))}</span></button>`; })()}
+      ? `<button class="account-cta signed" id="account-cta">${ico('user')} ${escapeHtml(t('signedInAs'))} <strong>${escapeHtml(a.username)}</strong></button>`
+      : `<button class="account-cta" id="account-cta"><span class="account-cta-main">${ico('user')} ${escapeHtml(t('authCta'))}</span><span class="account-cta-sub">${escapeHtml(t('authCtaSub'))}</span></button>`; })()}
     ${(() => { const a = loadProfile(); return a && a.username && a.streak > 0
-      ? `<div class="streak-chip" title="${escapeHtml(t('streakTip'))}">🔥 ${escapeHtml(t('streakChip', { n: a.streak }))}</div>` : ''; })()}
-    <button class="btn-gold quickplay-btn" id="quick-btn">⚡ ${escapeHtml(t('quickPlay'))}<span class="quickplay-sub">${escapeHtml(t('quickPlaySub'))}</span></button>
-    <div class="ranked-cta"><button class="btn-blue" id="ranked-btn">⚔️ ${escapeHtml(t('ranked1v1'))}</button>
-      <button class="btn-ghost" id="locker-btn">🎨 ${escapeHtml(t('lockerBtn'))}</button>
-      <button class="btn-ghost" id="invite-btn">🎁 ${escapeHtml(t('inviteFriends'))}</button></div>
+      ? `<div class="streak-chip" title="${escapeHtml(t('streakTip'))}">${ico('flame')} ${escapeHtml(t('streakChip', { n: a.streak }))}</div>` : ''; })()}
+    <button class="btn-primary quickplay-btn" id="quick-btn"><span class="qp-main">${ico('zap')} ${escapeHtml(t('quickPlay'))}</span><span class="quickplay-sub">${escapeHtml(t('quickPlaySub'))}</span></button>
+    <div class="ranked-cta"><button class="btn-ghost" id="ranked-btn">${ico('swords')} ${escapeHtml(t('ranked1v1'))}</button>
+      <button class="btn-ghost" id="locker-btn">${ico('palette')} ${escapeHtml(t('lockerBtn'))}</button>
+      <button class="btn-ghost" id="invite-btn">${ico('gift')} ${escapeHtml(t('inviteFriends'))}</button></div>
     ${publicRooms.length ? `<div class="public-games">
-      <div class="pg-head">🎲 ${escapeHtml(t('liveGames'))}</div>
+      <div class="pg-head">${ico('activity')} ${escapeHtml(t('liveGames'))}</div>
       <div class="pg-list">${publicRooms.map((r) => `
         <div class="pg-row">
           <span class="pg-info">${escapeHtml(r.host)} · ${r.players}/${r.max}</span>
-          <button class="btn-blue pg-join" data-code="${escapeHtml(r.code)}">${escapeHtml(t('joinBtn'))}</button>
+          <button class="btn-ghost pg-join" data-code="${escapeHtml(r.code)}">${escapeHtml(t('joinBtn'))}</button>
         </div>`).join('')}</div>
     </div>` : ''}
     <div class="landing-cards">
@@ -2671,7 +2761,7 @@ function renderLanding() {
         <div class="sub">${escapeHtml(t('createSub'))}</div>
         <div class="col">
           <input type="text" id="create-name" placeholder="${escapeHtml(t('yourName'))}" maxlength="20" autocomplete="off" />
-          <button class="btn-gold" id="create-btn">${escapeHtml(t('createGame'))}</button>
+          <button class="btn-ghost" id="create-btn">${escapeHtml(t('createGame'))}</button>
         </div>
       </div>
       <div class="card-panel">
@@ -2680,7 +2770,7 @@ function renderLanding() {
         <div class="col">
           <input type="text" id="join-name" placeholder="${escapeHtml(t('yourName'))}" maxlength="20" autocomplete="off" />
           <input type="text" id="join-code" class="code-input" placeholder="${escapeHtml(t('codePlaceholder'))}" maxlength="4" autocomplete="off" />
-          <button class="btn-blue" id="join-btn">${escapeHtml(t('joinGame'))}</button>
+          <button class="btn-ghost" id="join-btn">${escapeHtml(t('joinGame'))}</button>
         </div>
       </div>
     </div>
@@ -2833,18 +2923,18 @@ function renderLobby(state) {
     ? escapeHtml(t('rankedWaitOpp'))
     : (state.players.length < 2 ? escapeHtml(t('needTwo')) : escapeHtml(t('readyPlayers', { n: state.players.length })));
   const wrap = el(`<div class="lobby-wrap">
-    ${ranked ? `<div class="ranked-banner">⚔️ ${escapeHtml(t('rankedTag'))} · <span class="ranked-sub">${escapeHtml(t('rankedRules'))}</span></div>` : ''}
+    ${ranked ? `<div class="ranked-banner">${ico('swords')} ${escapeHtml(t('rankedTag'))} · <span class="ranked-sub">${escapeHtml(t('rankedRules'))}</span></div>` : ''}
     <div class="room-code-box">
       <div class="label">${escapeHtml(t('roomShare'))}</div>
       <div class="code" id="room-code-text">${escapeHtml(state.code)}</div>
       <div class="copy-hint">${escapeHtml(t('tapCopy'))}</div>
       ${!ranked ? `<div class="invite-share">
-        <button class="btn-gold invite-primary" id="invite-share-btn">📤 ${escapeHtml(t('inviteFriends'))}</button>
+        <button class="invite-primary" id="invite-share-btn">${ico('share')} ${escapeHtml(t('inviteFriends'))}</button>
         <div class="invite-quick">
-          <a class="invite-app" id="inv-wa" target="_blank" rel="noopener">💬 WhatsApp</a>
-          <a class="invite-app" id="inv-tg" target="_blank" rel="noopener">✈️ Telegram</a>
-          <a class="invite-app" id="inv-x" target="_blank" rel="noopener">✖️ X</a>
-          <button class="invite-app" id="copy-link-btn">🔗 ${escapeHtml(t('copyLink'))}</button>
+          <a class="invite-app" id="inv-wa" target="_blank" rel="noopener" aria-label="WhatsApp">${ico('chat')}<span class="lbl">WhatsApp</span></a>
+          <a class="invite-app" id="inv-tg" target="_blank" rel="noopener" aria-label="Telegram">${ico('send')}<span class="lbl">Telegram</span></a>
+          <a class="invite-app" id="inv-x" target="_blank" rel="noopener" aria-label="X">${ico('at')}<span class="lbl">X</span></a>
+          <button class="invite-app" id="copy-link-btn">${ico('link')} ${escapeHtml(t('copyLink'))}</button>
         </div>
       </div>` : ''}
     </div>
@@ -2896,7 +2986,7 @@ function renderLobby(state) {
     chip.appendChild(document.createTextNode(label + (p.isYou ? ` (${t('youTag')})` : '')));
     if (p.isBot) chip.appendChild(el(`<span class="diff-badge ${p.difficulty}">${difficultyLabel(p.difficulty)}</span>`));
     if (isHost && p.isBot) {
-      const rm = el(`<button class="btn-ghost" style="padding:2px 8px; margin-left:2px;" title="${escapeHtml(t('removeBot'))}">✕</button>`);
+      const rm = el(`<button class="btn-ghost" title="${escapeHtml(t('removeBot'))}" aria-label="${escapeHtml(t('removeBot'))}">${ico('x')}</button>`);
       rm.onclick = () => sendMsg({ type: 'removeBot', botId: p.id });
       chip.appendChild(rm);
     }
@@ -2908,7 +2998,7 @@ function renderLobby(state) {
     if (botRow) {
       const full = state.players.length >= 8;
       [['easy', t('diffEasy')], ['medium', t('diffMedium')], ['hard', t('diffHard')], ['impossible', t('diffImpossible')]].forEach(([diff, label]) => {
-        const b = el(`<button class="btn-ghost diff-btn ${diff}">+ ${escapeHtml(label)}</button>`);
+        const b = el(`<button class="btn-ghost diff-btn ${diff}">${ico('plus')} ${escapeHtml(label)}</button>`);
         b.disabled = full;
         b.onclick = () => sendMsg({ type: 'addBot', difficulty: diff });
         botRow.appendChild(b);
@@ -2954,7 +3044,7 @@ function renderTable(state) {
   const wrap = el(`<div class="game-wrap"></div>`);
 
   const topBar = el(`<div class="top-bar">
-    <div class="brand-mini">DUTCH</div>
+    <div class="brand-mini">${BRAND_MARK}<span class="brand-word">Dutch</span></div>
     <div class="row" style="gap:8px;">
       <div class="room-tag" id="room-tag">${escapeHtml(t('roomTag', { code: state.code }))}</div>
     </div>
@@ -2979,7 +3069,8 @@ function renderTable(state) {
     const card = el(`<div class="opp-card ${isActive ? 'active' : ''} ${isDutch ? 'dutch' : ''}" data-pid="${p.id}"></div>`);
     const nameRow = el(`<div class="opp-name"></div>`);
     nameRow.appendChild(avatarEl(p.id, state, 'sm'));
-    nameRow.appendChild(document.createTextNode((p.isBot ? '🤖 ' : '') + p.name));
+    if (p.isBot) nameRow.appendChild(el(`<span class="bot-mark" title="Bot">${ico('bot')}</span>`));
+    nameRow.appendChild(document.createTextNode(p.name));
     if (p.account && !p.left) {                     // only real accounts have a viewable profile
       nameRow.classList.add('lb-clickable');
       nameRow.title = t('viewProfile');
@@ -3282,45 +3373,55 @@ function renderActionBar(state) {
 
 // Draw a square, screenshot-friendly result card on a canvas (English text so it
 // travels well as a share asset; the surrounding UI stays localized).
+function roundRect(g, x, y, w, h, r) {
+  g.beginPath();
+  g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r);
+  g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath();
+}
 async function drawResultCard({ won, placement, players, total }) {
   const W = 1080, H = 1080;
   const c = document.createElement('canvas');
   c.width = W; c.height = H;
   const g = c.getContext('2d');
-  try { await document.fonts.ready; await document.fonts.load('700 150px Cinzel'); } catch (e) { /* fall back to serif */ }
+  try { await document.fonts.ready; await document.fonts.load('800 150px Sora'); } catch (e) { /* fall back to sans */ }
 
-  const bg = g.createRadialGradient(W / 2, H * 0.3, 60, W / 2, H * 0.42, W);
-  bg.addColorStop(0, '#1c8a5c'); bg.addColorStop(0.5, '#0b4d31'); bg.addColorStop(0.82, '#063a24'); bg.addColorStop(1, '#03230f');
-  g.fillStyle = bg; g.fillRect(0, 0, W, H);
-  g.strokeStyle = 'rgba(231,194,90,0.55)'; g.lineWidth = 8; g.strokeRect(30, 30, W - 60, H - 60);
+  // Flat charcoal board with a hairline frame and one denim accent.
+  g.fillStyle = '#0C0D11'; g.fillRect(0, 0, W, H);
+  g.fillStyle = '#14171F'; roundRect(g, 48, 48, W - 96, H - 96, 44); g.fill();
+  g.strokeStyle = '#363E4C'; g.lineWidth = 3; roundRect(g, 48, 48, W - 96, H - 96, 44); g.stroke();
+  g.fillStyle = '#6F93D6'; g.fillRect(48 + 44, 48, W - 96 - 88, 10);
 
   g.textAlign = 'center'; g.textBaseline = 'middle';
-  g.fillStyle = 'rgba(231,194,90,0.9)';
-  g.font = '54px Georgia, "Times New Roman", serif';
-  g.fillText('♠    ♥    ♣    ♦', W / 2, 155);
+  g.fillStyle = '#606775';
+  g.font = '600 50px Inter, Arial, sans-serif';
+  g.fillText('♠   ♥   ♣   ♦', W / 2, 170);
 
-  g.fillStyle = '#e7c25a';
-  g.font = '700 154px Cinzel, Georgia, serif';
-  g.fillText('DUTCH', W / 2, 310);
+  // "Dutch" on a denim pill with a flat lip
+  g.font = '800 150px Sora, Inter, Arial, sans-serif';
+  const tw = g.measureText('Dutch').width;
+  g.fillStyle = '#3A5791'; roundRect(g, W / 2 - tw / 2 - 40, 232, tw + 80, 176, 26); g.fill();
+  g.fillStyle = '#6F93D6'; roundRect(g, W / 2 - tw / 2 - 40, 222, tw + 80, 176, 26); g.fill();
+  g.fillStyle = '#0C0D11';
+  g.fillText('Dutch', W / 2, 314);
 
-  g.fillStyle = '#f6e6b8';
-  g.font = '700 66px Inter, Arial, sans-serif';
-  g.fillText(won ? '🏆  I WON' : `#${placement} of ${players}`, W / 2, 480);
+  g.fillStyle = '#C6CAD2';
+  g.font = '800 64px Sora, Inter, Arial, sans-serif';
+  g.fillText(won ? 'I won' : `#${placement} of ${players}`, W / 2, 500);
 
-  g.fillStyle = '#ffffff';
-  g.font = '800 250px Inter, Arial, sans-serif';
-  g.fillText(String(total), W / 2, 668);
-  g.fillStyle = 'rgba(255,255,255,0.82)';
-  g.font = '600 52px Inter, Arial, sans-serif';
-  g.fillText('points', W / 2, 812);
+  g.fillStyle = '#FFC54D';
+  g.font = '800 250px Sora, Inter, Arial, sans-serif';
+  g.fillText(String(total), W / 2, 680);
+  g.fillStyle = '#8E95A2';
+  g.font = '600 50px Inter, Arial, sans-serif';
+  g.fillText('points', W / 2, 820);
 
-  g.fillStyle = 'rgba(255,255,255,0.72)';
-  g.font = 'italic 500 48px Georgia, serif';
-  g.fillText('Lowest score wins.', W / 2, 902);
+  g.fillStyle = '#F2F3F0';
+  g.font = '700 50px Inter, Arial, sans-serif';
+  g.fillText('Lowest score wins.', W / 2, 900);
 
-  g.fillStyle = '#e7c25a';
-  g.font = '700 54px Inter, Arial, sans-serif';
-  g.fillText('Play free · dutchcardgame.com', W / 2, 992);
+  g.fillStyle = '#93AFE3';
+  g.font = '700 46px Inter, Arial, sans-serif';
+  g.fillText('Play free at dutchcardgame.com', W / 2, 975);
   return c;
 }
 
@@ -3363,6 +3464,7 @@ async function shareResult(state) {
   showToast(blob ? t('shareSaved') : t('inviteCopied'));
 }
 
+let lastCountedReveal = null;
 function renderReveal(state) {
   const isHost = state.hostId === state.youId;
   const reveal = state.reveal || [];
@@ -3371,15 +3473,19 @@ function renderReveal(state) {
   const iWon = !!myReveal && myReveal.total === minTotal;
 
   const ru = state.ranked && lastRankedUpdate ? lastRankedUpdate : null;
+  // Count scores up only the first time this round's results appear.
+  const revealKey = `${state.code}:${state.roundsPlayed}`;
+  const countReveal = revealKey !== lastCountedReveal;
+  lastCountedReveal = revealKey;
   const ruSign = ru && ru.delta > 0 ? '+' : '';
   const wrap = el(`<div class="reveal-wrap">
     <div class="brand" style="margin-bottom:18px;">
-      <h1 style="font-size:2rem;">${escapeHtml(t('roundOver'))}</h1>
+      <h1>${escapeHtml(t('roundOver'))}</h1>
       <div class="tagline">${escapeHtml(t('allRevealed'))}</div>
     </div>
     ${ru ? `<div class="rating-change ${ru.delta >= 0 ? 'up' : 'down'}">
       <span class="rating-delta">${ruSign}${ru.delta}</span>
-      <span class="rating-new">${escapeHtml(t('ratingCol'))} ${ru.rating}</span>
+      <span class="rating-new">${escapeHtml(t('ratingCol'))} <span id="rating-new-num">${ru.rating}</span></span>
     </div>` : ''}
     <div id="reveal-rows"></div>
     <div id="series-standings"></div>
@@ -3390,12 +3496,16 @@ function renderReveal(state) {
         : `<span class="help-text">${escapeHtml(t('waitingNewRound'))}</span>`}
     </div>
     <div class="row center" style="margin-top:12px;">
-      <button class="${iWon ? 'btn-gold share-win' : 'btn-blue'}" id="share-result-btn">${iWon ? '🎉 ' + escapeHtml(t('shareWin')) : '📸 ' + escapeHtml(t('shareResult'))}</button>
+      <button class="${iWon ? 'btn-primary share-win' : 'btn-ghost'} btn-ico" id="share-result-btn">${iWon ? ico('share') + ' ' + escapeHtml(t('shareWin')) : ico('camera') + ' ' + escapeHtml(t('shareResult'))}</button>
     </div>
     <div class="row center" style="margin-top:12px;" id="reveal-leave"></div>
   </div>`);
   wrap.querySelector('#reveal-leave').appendChild(leaveBtn(t('leaveRoom')));
   wrap.querySelector('#share-result-btn').onclick = () => shareResult(state);
+  if (ru && countReveal) {
+    countUp(wrap.querySelector('.rating-delta'), 0, ru.delta, { flash: ru.delta >= 0 ? 'up' : 'down', format: (n) => (n > 0 ? '+' : '') + n, delay: 200 });
+    countUp(wrap.querySelector('#rating-new-num'), ru.rating - ru.delta, ru.rating, { delay: 200 });
+  }
 
   // Cumulative match standings once more than one round has been played.
   const series = (state.series || []).slice().sort((a, b) => a.total - b.total);
@@ -3408,6 +3518,10 @@ function renderReveal(state) {
         <span class="grow">${escapeHtml(s.name)}${s.id === state.youId ? ` (${t('youTag')})` : ''}</span>
         <span class="series-total">${s.total}</span>
       </div>`);
+      if (countReveal) {
+        const thisRound = (reveal.find((r) => r.id === s.id) || {}).total || 0;
+        countUp(row.querySelector('.series-total'), s.total - thisRound, s.total, { delay: 400 });
+      }
       box.appendChild(row);
     });
     wrap.querySelector('#series-standings').appendChild(box);
@@ -3422,8 +3536,8 @@ function renderReveal(state) {
     const nameDiv = el(`<div class="rname"></div>`);
     nameDiv.appendChild(avatarEl(r.id, state, 'sm'));
     nameDiv.appendChild(document.createTextNode(r.name));
-    if (isWinner) nameDiv.appendChild(el(`<span class="badge-winner">🏆 ${escapeHtml(t('winner'))}</span>`));
-    if (r.id === state.dutchCallerId) nameDiv.appendChild(el(`<span class="badge-winner" style="background:#e2564f;color:white;">DUTCH</span>`));
+    if (isWinner) nameDiv.appendChild(el(`<span class="badge-winner">${ico('trophy')} ${escapeHtml(t('winner'))}</span>`));
+    if (r.id === state.dutchCallerId) nameDiv.appendChild(el(`<span class="mini-tag dutch">Dutch</span>`));
     row.appendChild(nameDiv);
     const cardsDiv = el(`<div class="rcards"></div>`);
     r.grid.forEach((c) => {
@@ -3434,7 +3548,9 @@ function renderReveal(state) {
       cardsDiv.appendChild(card);
     });
     row.appendChild(cardsDiv);
-    row.appendChild(el(`<div class="rtotal">${r.total} ${escapeHtml(t('ptsUnit'))}</div>`));
+    const tot = el(`<div class="rtotal"><span class="score-num">${r.total}</span> ${escapeHtml(t('ptsUnit'))}</div>`);
+    row.appendChild(tot);
+    if (countReveal) countUp(tot.firstElementChild, 0, r.total, { delay: 250 + ri * 120 });
     rows.appendChild(row);
   });
 
